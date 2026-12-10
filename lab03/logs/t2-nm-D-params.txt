@@ -1,0 +1,10 @@
+                 w __cxa_finalize@GLIBC_2.2.5
+                 U fprintf@GLIBC_2.2.5
+                 U fwrite@GLIBC_2.2.5
+                 w __gmon_start__
+                 w _ITM_deregisterTMCloneTable
+                 w _ITM_registerTMCloneTable
+                 U __libc_start_main@GLIBC_2.34
+                 U printf@GLIBC_2.2.5
+                 U puts@GLIBC_2.2.5
+0000000000004020 B stderr@GLIBC_2.2.5

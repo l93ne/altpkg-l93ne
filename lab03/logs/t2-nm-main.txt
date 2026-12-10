@@ -1,0 +1,7 @@
+                 U counter
+                 U end_mark
+0000000000000000 T main
+                 U printf
+                 U print_help
+                 U print_line
+                 U puts

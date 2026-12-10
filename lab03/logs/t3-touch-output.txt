@@ -1,0 +1,2 @@
+cc -Wall   -c -o output.o output.c
+cc -o params main.o output.o counter.o

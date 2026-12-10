@@ -1,0 +1,6 @@
+# Шаг 3: шаблонного правила нет - объектные файлы строит встроенное правило make
+#   %.o: %.c  ->  $(COMPILE.c) $(OUTPUT_OPTION) $<  =  $(CC) $(CFLAGS) $(CPPFLAGS) $(TARGET_ARCH) -c -o $@ $<
+CFLAGS = -Wall
+
+params: main.o output.o counter.o
+	$(CC) -o $@ $^

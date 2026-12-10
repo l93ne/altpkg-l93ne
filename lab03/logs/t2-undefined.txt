@@ -1,0 +1,9 @@
+counter
+end_mark
+fprintf
+fwrite
+printf
+print_help
+print_line
+puts
+stderr

@@ -1,0 +1,14 @@
+== params-static: NEEDED)             Совм. исп. библиотека: [libc.so.6]
+/lib64/ld-linux-x86-64.so.2
+rtld(GNU_HASH)
+libc.so.6(GLIBC_2.3.4)(64bit)
+libc.so.6(GLIBC_2.2.5)(64bit)
+libc.so.6(GLIBC_2.34)(64bit)
+== params-shared: NEEDED)             Совм. исп. библиотека: [libparams.so.1]
+NEEDED)             Совм. исп. библиотека: [libc.so.6]
+/lib64/ld-linux-x86-64.so.2
+rtld(GNU_HASH)
+libc.so.6(GLIBC_2.3.4)(64bit)
+libc.so.6(GLIBC_2.2.5)(64bit)
+libc.so.6(GLIBC_2.34)(64bit)
+libparams.so.1()(64bit) >= set:fcOQdWVig

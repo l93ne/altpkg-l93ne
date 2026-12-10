@@ -1,0 +1,8 @@
+# порождаемые при сборке файлы
+sources/params
+sources/params-static
+sources/params-shared
+sources/params-full
+sources/libparams.*
+sources/*.out
+sources/*.i

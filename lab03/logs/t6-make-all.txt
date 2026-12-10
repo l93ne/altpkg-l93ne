@@ -1,0 +1,15 @@
+cc -Wall -O2   -c -o main.o main.c
+cc -Wall -O2   -c -o output.o output.c
+cc -Wall -O2   -c -o counter.o counter.c
+cc  -o params main.o output.o counter.o 
+ar -rvU libparams.a output.o
+ar: создаётся libparams.a
+a - output.o
+ar -rvU libparams.a counter.o
+a - counter.o
+cc  -o params-static main.o -L. -Wl,-Bstatic -lparams -Wl,-Bdynamic 
+cc -Wall -O2 -fPIC -c -o output.pic.o output.c
+cc -Wall -O2 -fPIC -c -o counter.pic.o counter.c
+cc  -shared -Wl,-soname,libparams.so.1 -o libparams.so.1 output.pic.o counter.pic.o
+ln -sf libparams.so.1 libparams.so
+cc  -o params-shared main.o -L. -lparams 

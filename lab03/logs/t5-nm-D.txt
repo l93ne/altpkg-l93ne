@@ -1,0 +1,8 @@
+0000000000004024 B counter
+0000000000004018 D end_mark
+                 U __fprintf_chk@GLIBC_2.3.4
+                 U fwrite@GLIBC_2.2.5
+                 U __printf_chk@GLIBC_2.3.4
+0000000000001160 T print_help
+0000000000001130 T print_line
+                 U stderr@GLIBC_2.2.5

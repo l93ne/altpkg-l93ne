@@ -1,0 +1,8 @@
+                 U counter
+0000000000000000 D end_mark
+                 U fprintf
+                 U fwrite
+                 U printf
+000000000000003e T print_help
+0000000000000000 T print_line
+                 U stderr

@@ -1,0 +1,4 @@
+cc -Wall -c main.c -o main.o
+cc -Wall -c output.c -o output.o
+cc -Wall -c counter.c -o counter.o
+cc -o params main.o output.o counter.o

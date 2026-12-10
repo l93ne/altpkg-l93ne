@@ -1,0 +1,3 @@
+/usr/bin/params-shared
+/usr/bin/params-static
+/usr/lib64/libparams.so.1

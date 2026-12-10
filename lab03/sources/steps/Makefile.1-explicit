@@ -1,0 +1,12 @@
+# Шаг 1: отдельное правило для каждого модуля и правило компоновки
+params: main.o output.o counter.o
+	cc -o params main.o output.o counter.o
+
+main.o: main.c
+	cc -Wall -c main.c -o main.o
+
+output.o: output.c
+	cc -Wall -c output.c -o output.o
+
+counter.o: counter.c
+	cc -Wall -c counter.c -o counter.o

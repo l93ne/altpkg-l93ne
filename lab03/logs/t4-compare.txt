@@ -1,0 +1,5 @@
+params-static: 0 symbols
+params-full: 0 symbols
+params-full: cannot open `params-full' (No such file or directory)
+ldd: ./params-static: Нет такого файла или каталога
+ldd: ./params-full: Нет такого файла или каталога
