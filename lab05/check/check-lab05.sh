@@ -187,13 +187,16 @@ t7_groups() {
     [ "$(id -Gn | tr ' ' '\n' | grep -c -E '^user_[ab]2?$')" -ge 4 ] && [ -d "$HSH2/chroot/usr" ] && [ -d "$HSH2/aptbox" ]
 }
 t7_remote() {
+    local port=$((2400 + RANDOM % 500)) _i
+    retry hsh-install "$HSH" gdbserver > /dev/null 2>&1 && retry hsh-install --number=2 "$HSH2" gdb > /dev/null 2>&1 || return 1
     cc -O0 -g -o "$HSH/chroot/.in/r" aprog.c gen.c && cp aprog.c gen.c gen.h "$HSH/chroot/.in/r" "$HSH2/chroot/.in/" || return 1
-    (share_network=1 timeout 60 hsh-run --mountpoints=/proc "$HSH" -- gdbserver :2346 /.in/r 0 6 2 > srv.log 2>&1 &)
-    sleep 4
+    (share_network=1 timeout 90 hsh-run --mountpoints=/proc "$HSH" -- gdbserver ":$port" /.in/r 0 6 2 > srv.log 2>&1 &)
+    # ждём, пока сервер начнёт слушать порт
+    for _i in $(seq 30); do grep -q "Listening on port $port" srv.log && break; sleep 1; done
     share_network=1 timeout 60 hsh-run --number=2 --mountpoints=/proc "$HSH2" -- gdb -q -batch -ex 'directory /.in' \
-        -ex 'target remote 127.0.0.1:2346' -ex 'break generate' -ex continue -ex 'list 11,11' -ex continue /.in/r > cli.log 2>&1
+        -ex "target remote 127.0.0.1:$port" -ex 'break generate' -ex continue -ex 'list 11,11' -ex continue /.in/r > cli.log 2>&1
     sleep 2
-    grep -q 'Listening on port 2346' srv.log && grep -q 'Remote debugging from host' srv.log &&
+    grep -q "Listening on port $port" srv.log && grep -q 'Remote debugging from host' srv.log &&
         grep -q 'Breakpoint 1, generate' cli.log && grep -q 'printf' cli.log
 }
 t7_ptrace() {
