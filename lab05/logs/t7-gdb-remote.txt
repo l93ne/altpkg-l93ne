@@ -1,0 +1,11 @@
+warning: File transfers from remote targets can be slow. Use "set sysroot" to access files locally instead.
+0x00007ffff7fe4140 in _start () from target:/lib64/ld-linux-x86-64.so.2
+Breakpoint 1 at 0x5555555553bc: file gen.c, line 7.
+Breakpoint 1, generate (start=0, end=6, step=2) at gen.c:7
+7	    long value = start;
+10	    while (step > 0 ? value <= end : value >= end) {
+11	        printf("%ld\n", value);
+12	        value += step;
+#0  generate (start=0, end=6, step=2) at gen.c:7
+#1  0x000055555555538d in main (argc=4, argv=0x7fffffffed68) at aprog.c:43
+[Inferior 1 (process 176084) exited normally]

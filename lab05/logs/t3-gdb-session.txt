@@ -1,0 +1,47 @@
+Breakpoint 1 at 0x1161: file bug.c, line 14.
+Breakpoint 2 at 0x117f: file bug.c, line 20.
+Num     Type           Disp Enb Address            What
+1       breakpoint     keep y   0x0000000000001161 in remember at bug.c:14
+2       breakpoint     keep y   0x000000000000117f in square at bug.c:20
+Starting program: /home/user/altpkg-l93ne/lab05/sources/bug 
+Missing separate debuginfo for /lib64/ld-linux-x86-64.so.2.
+Try to install the hash file /usr/lib/debug/.build-id/62/429d699c6000d36d1a89b6a7def69e8ce8144a.debug
+Missing separate debuginfo for /lib64/libc.so.6.
+Try to install the hash file /usr/lib/debug/.build-id/16/9e9c77efa2e23950e429aa9b36a179832d8ae6.debug
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib64/libthread_db.so.1".
+
+Breakpoint 1, remember (acc=0x7fffffffe168) at bug.c:14
+14	    long *slot = acc;           /* локальная переменная со значением */
+$1 = (long **) 0x7fffffffe138
+15	    last = slot;
+$2 = (long *) 0x7fffffffe168
+Continuing.
+
+Breakpoint 2, square (x=1) at bug.c:20
+20	    long result = 0;
+$3 = (long **) 0x7fffffffe138
+$4 = (long *) 0x7fffffffe168
+$5 = (long *) 0x7fffffffe168
+$6 = (void *) 0x7fffffffe140
+0x7fffffffe120:	0x00007fffffffe180	0x0000000000000001
+0x7fffffffe130:	0x0000000000000019	0x00007fffffffe168
+0x7fffffffe140:	0x00007fffffffe180	0x00005555555551e4
+0x7fffffffe150:	0x0000000000000000	0x0000000000000005
+#0  square (x=1) at bug.c:20
+#1  0x00005555555551e4 in sum_squares (n=5) at bug.c:35
+#2  0x0000555555555257 in main (argc=1, argv=0x7fffffffe2c8) at bug.c:43
+#1  0x00005555555551e4 in sum_squares (n=5) at bug.c:35
+35	        sum += square(i);
+i = 1
+sum = 0
+#2  0x0000555555555257 in main (argc=1, argv=0x7fffffffe2c8) at bug.c:43
+43	    printf("sum of squares 1..%ld = %ld\n", n, sum_squares(n));
+argc = 1
+argv = 0x7fffffffe2c8
+#0  square (x=1) at bug.c:20
+20	    long result = 0;
+Run till exit from #0  square (x=1) at bug.c:20
+0x00005555555551e4 in sum_squares (n=5) at bug.c:35
+35	        sum += square(i);
+Value returned is $7 = 0

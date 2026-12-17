@@ -1,0 +1,3 @@
+-rwxr-xr-x 1 user user 21976 дек 18 00:19 aprog-O0g
+-rwxr-xr-x 1 user user 23904 дек 18 00:19 aprog-O2g
+-rwxr-xr-x 1 user user 18832 дек 18 00:19 aprog-plain

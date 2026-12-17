@@ -1,0 +1,2 @@
+hsh-prep: создаю окружение /home/user/hasher-prep
+hsh-prep: устанавливаю: gdb strace

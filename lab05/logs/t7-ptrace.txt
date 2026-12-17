@@ -1,0 +1,4 @@
+ptrace: Операция не позволена.
+process 176963
+[Inferior 1 (process 176963) detached]
+ptrace: Операция не позволена.

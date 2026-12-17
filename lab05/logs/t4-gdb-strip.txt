@@ -1,0 +1,6 @@
+== aprog-g
+6	{
+7	    long value = start;
+8	    int count = 0;
+== aprog-stripped
+No symbol table is loaded.  Use the "file" command.

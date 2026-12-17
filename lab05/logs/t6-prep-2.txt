@@ -1,0 +1,6 @@
+hsh-prep: окружение /home/user/hasher-prep уже есть, не пересоздаётся
+hsh-prep: все пакеты уже установлены: gdb strace
+gdb-14.1.0.56.d739d4fd457-alt1.x86_64
+strace-7.0-alt1.x86_64
+2
+/proc mounted

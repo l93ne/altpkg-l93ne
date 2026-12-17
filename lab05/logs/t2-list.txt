@@ -1,0 +1,9 @@
+== plain
+== O0g
+1	#include <stdio.h>
+2	#include "gen.h"
+3	
+== O2g
+2	#include "gen.h"
+3	
+4	/* Печать арифметической прогрессии от start до end с шагом step (включительно). */

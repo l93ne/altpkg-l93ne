@@ -1,0 +1,4 @@
+-rwxr-xr-x 1 user user 22008 дек 18 00:24 aprog-g
+-rwxr-xr-x 1 user user 14936 дек 18 00:27 aprog-stripped
+aprog-g:        ELF 64-bit LSB pie executable, for GNU/Linux 3.2.0, with debug_info, not stripped
+aprog-stripped: ELF 64-bit LSB pie executable, for GNU/Linux 3.2.0, stripped

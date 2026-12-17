@@ -1,0 +1,6 @@
+  Class:                             ELF64
+  Data:                              2's complement, little endian
+  Type:                              DYN (Position-Independent Executable file)
+  Entry point address:               0x1090
+  Number of program headers:         13
+  Number of section headers:         39

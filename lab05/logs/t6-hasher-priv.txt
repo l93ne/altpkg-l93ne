@@ -1,0 +1,2 @@
+proc /proc proc rw,nosuid,nodev,noexec,gid=proc 0 0
+allowed_mountpoints=/dev/pts,/proc

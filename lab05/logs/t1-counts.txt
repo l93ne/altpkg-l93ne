@@ -1,0 +1,2 @@
+program headers: 13
+section headers: 39

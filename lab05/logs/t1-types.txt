@@ -1,0 +1,9 @@
+== gen.o
+gen.o: ELF 64-bit LSB relocatable, x86-64
+  Type:                              REL (Relocatable file)
+== libgen.so
+libgen.so: ELF 64-bit LSB shared object, x86-64
+  Type:                              DYN (Shared object file)
+== aprog
+aprog: ELF 64-bit LSB pie executable, x86-64
+  Type:                              DYN (Position-Independent Executable file)

@@ -1,0 +1,9 @@
+Process /.in/aprog-g created; pid = 176084
+Listening on port 2345
+Remote debugging from host 127.0.0.1, port 40576
+0
+2
+4
+6
+
+Child exited with status 0

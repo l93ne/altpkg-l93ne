@@ -1,0 +1,8 @@
+sources/aprog
+sources/aprog-*
+sources/bug
+sources/bug-fixed
+sources/*.o
+sources/*.so
+sources/*.out
+sources/*.log

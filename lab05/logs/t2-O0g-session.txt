@@ -1,0 +1,20 @@
+Breakpoint 1 at 0x13bc: file ./gen.c, line 7.
+Starting program: /home/user/altpkg-l93ne/lab05/sources/aprog-O0g 0 5 1 > /dev/null
+Missing separate debuginfo for /lib64/ld-linux-x86-64.so.2.
+Try to install the hash file /usr/lib/debug/.build-id/62/429d699c6000d36d1a89b6a7def69e8ce8144a.debug
+Missing separate debuginfo for /lib64/libc.so.6.
+Try to install the hash file /usr/lib/debug/.build-id/16/9e9c77efa2e23950e429aa9b36a179832d8ae6.debug
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib64/libthread_db.so.1".
+
+Breakpoint 1, generate (start=0, end=5, step=1) at ./gen.c:7
+7	    long value = start;
+8	    int count = 0;
+10	    while (step > 0 ? value <= end : value >= end) {
+value = 0
+count = 0
+11	        printf("%ld\n", value);
+10	    while (step > 0 ? value <= end : value >= end) {
+11	        printf("%ld\n", value);
+12	        value += step;
+13	        count++;
