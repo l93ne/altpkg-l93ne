@@ -1,0 +1,2 @@
+join: logs/t3-comm-user.txt:21: is not sorted: dbus            lp
+join: входные данные не отсортированы

@@ -1,0 +1,47 @@
+<86>Dec 17 08:58:58 userdel[43808]: delete user 'rooter'
+<86>Dec 17 08:58:58 userdel[43808]: removed group 'rooter' owned by 'rooter'
+<86>Dec 17 08:58:58 groupadd[43815]: group added to /etc/group: name=rooter, GID=1001
+<86>Dec 17 08:58:58 groupadd[43815]: group added to /etc/gshadow: name=rooter
+<86>Dec 17 08:58:58 groupadd[43815]: new group: name=rooter, GID=1001
+<86>Dec 17 08:58:58 useradd[43821]: new user: name=rooter, UID=1001, GID=1001, home=/root, shell=/bin/bash, from=none
+<86>Dec 17 08:58:58 userdel[43831]: delete user 'builder'
+<86>Dec 17 08:58:58 userdel[43831]: removed group 'builder' owned by 'builder'
+<86>Dec 17 08:58:58 groupadd[43838]: group added to /etc/group: name=builder, GID=1002
+<86>Dec 17 08:58:58 groupadd[43838]: group added to /etc/gshadow: name=builder
+<86>Dec 17 08:58:58 groupadd[43838]: new group: name=builder, GID=1002
+<86>Dec 17 08:58:58 useradd[43844]: new user: name=builder, UID=1002, GID=1002, home=/usr/src, shell=/bin/bash, from=none
+Building target platforms: x86_64
+Building for target x86_64
+Wrote: /usr/src/in/srpm/todo-l93ne-1.1-alt1.src.rpm (w1.gzdio)
+Installing todo-l93ne-1.1-alt1.src.rpm
+Building target platforms: x86_64
+Building for target x86_64
+Executing(%install): /bin/sh -e /usr/src/tmp/rpmb-tmp.FPuvit
++ umask 022
++ /bin/mkdir -p /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ /bin/chmod -Rf u+rwX -- /usr/src/tmp/todo-l93ne-buildroot
++ :
++ /bin/rm -rf -- /usr/src/tmp/todo-l93ne-buildroot
++ PATH=/usr/libexec/rpm-build:/usr/src/bin:/usr/bin:/bin:/usr/local/bin:/usr/games
++ install -D -m755 /usr/src/RPM/SOURCES/todo-l93ne /usr/src/tmp/todo-l93ne-buildroot/usr/bin/todo-l93ne
++ /usr/lib/rpm/brp-alt
+Cleaning files in /usr/src/tmp/todo-l93ne-buildroot (auto)
+Verifying and fixing files in /usr/src/tmp/todo-l93ne-buildroot (binconfig,pkgconfig,libtool,desktop,gnuconfig)
+Checking contents of files in /usr/src/tmp/todo-l93ne-buildroot/ (default)
+Compressing files in /usr/src/tmp/todo-l93ne-buildroot (auto)
+Verifying ELF objects in /usr/src/tmp/todo-l93ne-buildroot (arch=normal,fhs=normal,lfs=relaxed,lint=relaxed,rpath=normal,stack=normal,textrel=normal,unresolved=normal)
+Splitting links to aliased files under /{,s}bin in /usr/src/tmp/todo-l93ne-buildroot
+Processing files: todo-l93ne-1.1-alt1
+Finding Provides (using /usr/lib/rpm/find-provides)
+Executing(+autodep): /bin/sh -e /usr/src/tmp/rpmb-autodep.u7Enp0
+find-provides: running scripts (debuginfo,lib,pam,perl,pkgconfig,python,python3,shell,sysusers)
+Finding Requires (using /usr/lib/rpm/find-requires)
+Executing(+autodep): /bin/sh -e /usr/src/tmp/rpmb-autodep.6DQF7h
+find-requires: running scripts (cpp,debuginfo,files,lib,pam,perl,pkgconfig,pkgconfiglib,python,python3,rpmlib,shebang,shell,static,symlinks,systemd-services)
+find-requires: FINDPACKAGE-COMMANDS: cat clear dialog grep mkdir mktemp rm sed tr wc
+Requires: /bin/bash, coreutils, dialog, grep, sed, termutils
+Wrote: /usr/src/RPM/SRPMS/todo-l93ne-1.1-alt1.src.rpm (w2.lzdio)
+Wrote: /usr/src/RPM/RPMS/noarch/todo-l93ne-1.1-alt1.noarch.rpm (w2.lzdio)
+0.89user 1.38system 0:04.81elapsed 47%CPU (0avgtext+0avgdata 8440maxresident)k
+0inputs+264outputs (2major+105523minor)pagefaults 0swaps

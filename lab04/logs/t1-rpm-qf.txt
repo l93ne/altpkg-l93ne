@@ -1,0 +1,5 @@
+ls    /usr/bin/ls    coreutils-9.4.0.75.7f2c97-alt1.x86_64
+grep  /usr/bin/grep  grep-3.11.0.20.dd8f-alt1.x86_64
+sed   /usr/bin/sed   sed-4.9.0.32.5420-alt1.x86_64
+test  /usr/bin/test  coreutils-9.4.0.75.7f2c97-alt1.x86_64
+echo  /usr/bin/echo  coreutils-9.4.0.75.7f2c97-alt1.x86_64

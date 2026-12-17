@@ -1,0 +1,7 @@
+51a1571eadcc3aecd2a6bceafff99cdd8e1c8150	HEAD
+51a1571eadcc3aecd2a6bceafff99cdd8e1c8150	refs/heads/master
+fa5554dc125938103af360dadc9cf3f06a47d2a5	refs/heads/srpms
+875c80a34d1183cbe25cb068abefaf0ed6b47e8e	refs/tags/1.0-alt1
+fa5554dc125938103af360dadc9cf3f06a47d2a5	refs/tags/1.0-alt1^{}
+d463d57b739c05eec9045f9f26d97036c8b9a24c	refs/tags/1.1-alt1
+51a1571eadcc3aecd2a6bceafff99cdd8e1c8150	refs/tags/1.1-alt1^{}

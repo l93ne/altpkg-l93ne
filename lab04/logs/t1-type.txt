@@ -1,0 +1,12 @@
+cd — это встроенная команда bash
+echo — это встроенная команда bash
+echo является /usr/bin/echo
+test — это встроенная команда bash
+test является /usr/bin/test
+ls — это псевдонимом для «ls --color=auto»
+ls является /usr/bin/ls
+ll — это псевдонимом для «ls -laptc»
+grep — это псевдонимом для «grep --color=auto»
+grep является /usr/bin/grep
+sed является /usr/bin/sed
+sed является /bin/sed

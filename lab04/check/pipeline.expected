@@ -1,0 +1,4 @@
+/bin/bash: 2 ok
+/bin/false: 1 ok
+/dev/null: 49 missing
+/sbin/nologin: 4 ok
