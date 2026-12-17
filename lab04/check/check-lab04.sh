@@ -88,7 +88,10 @@ t1_pipeline() {
     while read -r n sh; do
         if test -x "$sh"; then echo "$sh: $n ok"; else echo "$sh: $n missing"; fi
     done < shells > pipeline
-    diff pipeline "$LAB/check/pipeline.expected"
+    # число учётных записей меняется вместе со стендом, поэтому сравниваются оболочки и их статус,
+    # а сохранённый вывод - с эталоном целиком
+    diff <(sed 's/: [0-9]* / /' pipeline) <(sed 's/: [0-9]* / /' "$LAB/check/pipeline.expected") &&
+        diff "$LAB/logs/t1-pipeline.txt" "$LAB/check/pipeline.expected"
 }
 
 # --- Задание 2. Временные файлы и сигналы ---
