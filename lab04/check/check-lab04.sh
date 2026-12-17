@@ -62,7 +62,9 @@ t1_owners() {
     [ "$(wc -l < "$LAB/logs/t1-rpm-qf.txt")" -ge 5 ]
 }
 t1_env() {
-    local V=shell_only
+    # переменная V могла остаться экспортированной в вызывающей оболочке - убираем её
+    unset V W
+    V=shell_only
     [ -z "$(bash -c 'echo "${V-}"')" ] || return 1
     export V
     [ "$(bash -c 'echo "$V"')" = shell_only ] && bash -c 'W=x; export W' && [ -z "${W-}" ]
