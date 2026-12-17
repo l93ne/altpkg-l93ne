@@ -1,0 +1,2 @@
+/usr/bin/rgrep
+/usr/bin/rgroups

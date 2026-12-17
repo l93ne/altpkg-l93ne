@@ -1,0 +1,6 @@
+echo '\\\\'            bash: \\\\   zsh: \\
+/bin/echo '\\\\'       bash: \\\\   zsh: \\\\
+echo "\\\\"            bash: \\     zsh: \
+/bin/echo "\\\\"       bash: \\     zsh: \\
+echo \\\\              bash: \\     zsh: \
+echo -e '\\\\'         bash: \\     zsh: \\

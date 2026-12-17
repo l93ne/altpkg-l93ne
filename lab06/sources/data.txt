@@ -1,0 +1,20 @@
+alpha beta gamma
+count = 42
+int main(void)
+_tmp_value1 = value2 + 7
+2026-12-18 report.txt
+hello hello world
+abcabc
+aaaa
+color colour
+0
+007
+3.14
+-15
+x = y
+the the end
+user@alt:~$ ls
+Ёлка и ёж
+CamelCaseName
+snake_case_name
+foo(bar(baz))

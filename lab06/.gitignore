@@ -1,0 +1,6 @@
+sources/rgrep
+sources/rgroups
+sources/rsubst
+sources/rgrep-nofree
+sources/*.o
+sources/*.out

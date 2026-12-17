@@ -1,0 +1,6 @@
+echo '\\\\'
+/bin/echo '\\\\'
+echo "\\\\"
+/bin/echo "\\\\"
+echo \\\\
+echo -e '\\\\'

@@ -1,0 +1,4 @@
+7fcb12b6384e4d42e87cc95ff95c3b6a67a6501b	HEAD
+7fcb12b6384e4d42e87cc95ff95c3b6a67a6501b	refs/heads/master
+466dbcb19427771c3b62a0974f64a7599d4e7b71	refs/tags/1.0-alt1
+7fcb12b6384e4d42e87cc95ff95c3b6a67a6501b	refs/tags/1.0-alt1^{}

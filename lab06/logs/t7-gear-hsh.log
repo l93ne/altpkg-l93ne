@@ -1,0 +1,104 @@
+<86>Dec 17 22:48:16 userdel[208159]: delete user 'rooter'
+<86>Dec 17 22:48:16 userdel[208159]: removed group 'rooter' owned by 'rooter'
+<86>Dec 17 22:48:16 userdel[208159]: removed shadow group 'rooter' owned by 'rooter'
+<86>Dec 17 22:48:17 groupadd[208166]: group added to /etc/group: name=rooter, GID=1003
+<86>Dec 17 22:48:17 groupadd[208166]: group added to /etc/gshadow: name=rooter
+<86>Dec 17 22:48:17 groupadd[208166]: new group: name=rooter, GID=1003
+<86>Dec 17 22:48:17 useradd[208172]: new user: name=rooter, UID=1003, GID=1003, home=/root, shell=/bin/bash, from=none
+<86>Dec 17 22:48:17 userdel[208182]: delete user 'builder'
+<86>Dec 17 22:48:17 userdel[208182]: removed group 'builder' owned by 'builder'
+<86>Dec 17 22:48:17 userdel[208182]: removed shadow group 'builder' owned by 'builder'
+<86>Dec 17 22:48:17 groupadd[208189]: group added to /etc/group: name=builder, GID=1004
+<86>Dec 17 22:48:17 groupadd[208189]: group added to /etc/gshadow: name=builder
+<86>Dec 17 22:48:17 groupadd[208189]: new group: name=builder, GID=1004
+<86>Dec 17 22:48:17 useradd[208195]: new user: name=builder, UID=1004, GID=1004, home=/usr/src, shell=/bin/bash, from=none
+Building target platforms: x86_64
+Building for target x86_64
+Wrote: /usr/src/in/srpm/regex-l93ne-1.0-alt1.src.rpm (w1.gzdio)
+Installing regex-l93ne-1.0-alt1.src.rpm
+Building target platforms: x86_64
+Building for target x86_64
+Executing(%prep): /bin/sh -e /usr/src/tmp/rpmb-tmp.o5ROwT
++ umask 022
++ /bin/mkdir -p /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ rm -rf regex-l93ne-1.0
++ echo 'Source #0 (regex-l93ne-1.0.tar):'
+Source #0 (regex-l93ne-1.0.tar):
++ /bin/tar -xf /usr/src/RPM/SOURCES/regex-l93ne-1.0.tar
++ cd regex-l93ne-1.0
++ /bin/chmod -c -Rf u+rwX,go-w .
++ exit 0
+Executing(%build): /bin/sh -e /usr/src/tmp/rpmb-tmp.LNnfHf
++ umask 022
++ /bin/mkdir -p /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ cd regex-l93ne-1.0
++ make -j3 'CFLAGS=-pipe -frecord-gcc-switches -Wall -g -O2 -flto=auto'
+make: Entering directory '/usr/src/RPM/BUILD/regex-l93ne-1.0'
+cc -pipe -frecord-gcc-switches -Wall -g -O2 -flto=auto -Wall -Wextra -o rgrep rgrep.c
+make: Leaving directory '/usr/src/RPM/BUILD/regex-l93ne-1.0'
+make: Entering directory '/usr/src/RPM/BUILD/regex-l93ne-1.0'
+cc -pipe -frecord-gcc-switches -Wall -g -O2 -flto=auto -Wall -Wextra -DGROUPS -o rgroups rgrep.c
+make: Leaving directory '/usr/src/RPM/BUILD/regex-l93ne-1.0'
+make: Entering directory '/usr/src/RPM/BUILD/regex-l93ne-1.0'
+cc -pipe -frecord-gcc-switches -Wall -g -O2 -flto=auto -Wall -Wextra -o rsubst rsubst.c
+make: Leaving directory '/usr/src/RPM/BUILD/regex-l93ne-1.0'
++ exit 0
+Executing(%install): /bin/sh -e /usr/src/tmp/rpmb-tmp.txlceW
++ umask 022
++ /bin/mkdir -p /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ /bin/chmod -Rf u+rwX -- /usr/src/tmp/regex-l93ne-buildroot
++ :
++ /bin/rm -rf -- /usr/src/tmp/regex-l93ne-buildroot
++ PATH=/usr/libexec/rpm-build:/usr/src/bin:/usr/bin:/bin:/usr/local/bin:/usr/games
++ cd regex-l93ne-1.0
++ make 'INSTALL=/usr/libexec/rpm-build/install -p' install DESTDIR=/usr/src/tmp/regex-l93ne-buildroot BINDIR=/usr/bin
+make: Entering directory '/usr/src/RPM/BUILD/regex-l93ne-1.0'
+install -D -m 755 rgrep /usr/src/tmp/regex-l93ne-buildroot/usr/bin/rgrep
+install -D -m 755 rgroups /usr/src/tmp/regex-l93ne-buildroot/usr/bin/rgroups
+make: Leaving directory '/usr/src/RPM/BUILD/regex-l93ne-1.0'
++ /usr/lib/rpm/brp-alt
+Cleaning files in /usr/src/tmp/regex-l93ne-buildroot (auto)
+Verifying and fixing files in /usr/src/tmp/regex-l93ne-buildroot (binconfig,pkgconfig,libtool,desktop,gnuconfig)
+Checking contents of files in /usr/src/tmp/regex-l93ne-buildroot/ (default)
+Compressing files in /usr/src/tmp/regex-l93ne-buildroot (auto)
+Verifying ELF objects in /usr/src/tmp/regex-l93ne-buildroot (arch=normal,fhs=normal,lfs=relaxed,lint=relaxed,rpath=normal,stack=normal,textrel=normal,unresolved=normal)
+Splitting links to aliased files under /{,s}bin in /usr/src/tmp/regex-l93ne-buildroot
+Executing(%check): /bin/sh -e /usr/src/tmp/rpmb-tmp.Exiflp
++ umask 022
++ /bin/mkdir -p /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ cd regex-l93ne-1.0
++ make check
+make: Entering directory '/usr/src/RPM/BUILD/regex-l93ne-1.0'
+rgrep = grep -E: 8 expressions
+rsubst = sed -E: 12 cases
+make: Leaving directory '/usr/src/RPM/BUILD/regex-l93ne-1.0'
++ exit 0
+Processing files: regex-l93ne-1.0-alt1
+Finding Provides (using /usr/lib/rpm/find-provides)
+Executing(+autodep): /bin/sh -e /usr/src/tmp/rpmb-autodep.Bo38eP
+find-provides: running scripts (debuginfo,lib,pam,perl,pkgconfig,python,python3,shell,sysusers)
+Finding Requires (using /usr/lib/rpm/find-requires)
+Executing(+autodep): /bin/sh -e /usr/src/tmp/rpmb-autodep.8GCC9l
+find-requires: running scripts (cpp,debuginfo,files,lib,pam,perl,pkgconfig,pkgconfiglib,python,python3,rpmlib,shebang,shell,static,symlinks,systemd-services)
+Requires: /lib64/ld-linux-x86-64.so.2, libc.so.6(GLIBC_2.2.5)(64bit), libc.so.6(GLIBC_2.3.4)(64bit), libc.so.6(GLIBC_2.34)(64bit), libc.so.6(GLIBC_2.4)(64bit), rtld(GNU_HASH)
+Finding debuginfo files (using /usr/lib/rpm/find-debuginfo-files)
+Executing(+autodep): /bin/sh -e /usr/src/tmp/rpmb-autodep.7138hp
+Creating regex-l93ne-debuginfo package
+Processing files: regex-l93ne-debuginfo-1.0-alt1
+Finding Provides (using /usr/lib/rpm/find-provides)
+Executing(+autodep): /bin/sh -e /usr/src/tmp/rpmb-autodep.2pgjSx
+find-provides: running scripts (debuginfo)
+Finding Requires (using /usr/lib/rpm/find-requires)
+Executing(+autodep): /bin/sh -e /usr/src/tmp/rpmb-autodep.p8jX0o
+find-requires: running scripts (debuginfo)
+Requires: regex-l93ne = 1.0-alt1, /usr/lib/debug/lib64/ld-linux-x86-64.so.2.debug, debug64(libc.so.6)
+Wrote: /usr/src/RPM/SRPMS/regex-l93ne-1.0-alt1.src.rpm (w2.lzdio)
+Wrote: /usr/src/RPM/RPMS/x86_64/regex-l93ne-1.0-alt1.x86_64.rpm (w2.lzdio)
+Wrote: /usr/src/RPM/RPMS/x86_64/regex-l93ne-debuginfo-1.0-alt1.x86_64.rpm (w2.lzdio)
+1.97user 2.89system 0:07.45elapsed 65%CPU (0avgtext+0avgdata 24240maxresident)k
+0inputs+2056outputs (0major+214851minor)pagefaults 0swaps

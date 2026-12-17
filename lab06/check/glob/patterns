@@ -1,0 +1,5 @@
+star_txt	*.txt
+report_q_txt	report?.txt
+report_12_txt	report[12].txt
+report_digit_star	report[0-9]*
+report_notdigit_txt	report[!0-9].txt

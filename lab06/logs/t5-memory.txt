@@ -1,0 +1,7 @@
+rgrep: max RSS 1556 KB, 0.46 s
+rgrep-nofree: max RSS 376404 KB, 1.17 s
+== rgrep
+==205133==     in use at exit: 0 bytes in 0 blocks
+== rgrep-nofree
+==205139==     in use at exit: 240,000 bytes in 2,000 blocks
+==205139==    definitely lost: 240,000 bytes in 2,000 blocks

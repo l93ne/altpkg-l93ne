@@ -1,0 +1,5 @@
+*.txt             ab.txt a.txt list.txt report10.txt report1.txt report2.txt reportA.txt
+report?.txt       report1.txt report2.txt reportA.txt
+report[12].txt    report1.txt report2.txt
+report[0-9]*      report10.txt report1.txt report2.txt
+report[!0-9].txt  reportA.txt
