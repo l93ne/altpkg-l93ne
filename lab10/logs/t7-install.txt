@@ -1,0 +1,1 @@
+<13>Dec 18 13:06:07 rpmi: nyancat-1.5.2-alt1 1797599084 installed

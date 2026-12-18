@@ -1,0 +1,19 @@
+diff -ru a/two.txt b/two.txt
+--- a/two.txt	2026-12-18 15:30:33.358096344 +0300
++++ b/two.txt	2026-12-18 15:30:33.367096137 +0300
+@@ -1,12 +1,13 @@
+ # Конфигурация учебного сервиса
+ name = demo
+ version = 1.0
+-port = 8080
++port = 9090
+ host = localhost
+ log_level = info
+ log_file = /var/log/demo.log
+ max_clients = 10
+-timeout = 30
++timeout = 60
++keepalive = on
+ retries = 3
+ cache = on
+ cache_size = 64

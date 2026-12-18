@@ -1,0 +1,12 @@
+--- conf.txt
++++ conf.txt
+@@ -6,7 +6,8 @@
+ log_level = info
+ log_file = /var/log/demo.log
+ max_clients = 10
+-timeout = 30
++timeout = 60
++keepalive = on
+ retries = 3
+ cache = on
+ cache_size = 64

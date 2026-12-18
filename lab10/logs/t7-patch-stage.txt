@@ -1,0 +1,9 @@
++ /usr/bin/patch -p2
+patching file src/Makefile
++ /usr/bin/patch -p2
+patching file Makefile
++ /usr/bin/patch -p2
+patching file nyancat.1
+patching file src/nyancat.c
+Wrote: /usr/src/RPM/RPMS/x86_64/nyancat-1.5.2-alt1.x86_64.rpm (w2.lzdio)
+Wrote: /usr/src/RPM/RPMS/x86_64/nyancat-debuginfo-1.5.2-alt1.x86_64.rpm (w2.lzdio)

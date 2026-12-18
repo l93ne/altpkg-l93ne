@@ -1,0 +1,20 @@
+--- orig.txt	2026-12-18 15:27:08.660420158 +0300
++++ mid.txt	2026-12-18 15:28:40.903894835 +0300
+@@ -1,7 +1,7 @@
+ # Конфигурация учебного сервиса
+ name = demo
+ version = 1.0
+-port = 8080
++port = 9090
+ host = localhost
+ log_level = info
+ log_file = /var/log/demo.log
+--- mid.txt	2026-12-18 15:28:40.903894835 +0300
++++ new.txt	2026-12-18 15:27:57.458649430 +0300
+@@ -16,5 +16,5 @@
+ pid_file = /run/demo.pid
+ data_dir = /var/lib/demo
+ tmp_dir = /tmp
+-locale = C
++locale = ru_RU.UTF-8
+ # конец файла

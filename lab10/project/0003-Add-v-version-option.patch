@@ -1,0 +1,92 @@
+From e5d7fd2bee00c5dbaf9d0eaa75a5e9d528a63cde Mon Sep 17 00:00:00 2001
+From: l93ne <l93ne@altlinux.org>
+Date: Fri, 18 Dec 2026 16:02:55 +0300
+Subject: [PATCH 3/3] Add -v/--version option
+
+---
+ nyancat/nyancat.1     |  5 ++++-
+ nyancat/src/nyancat.c | 13 +++++++++++--
+ 2 files changed, 15 insertions(+), 3 deletions(-)
+
+diff --git a/nyancat/nyancat.1 b/nyancat/nyancat.1
+index 4438ef5..799588c 100644
+--- a/nyancat/nyancat.1
++++ b/nyancat/nyancat.1
+@@ -2,7 +2,7 @@
+ .SH NAME
+ nyancat \- terminal-based Pop Tart Cat animation
+ .SH SYNOPSIS
+-.B nyancat [ \-hitn ] [\-f frames]
++.B nyancat [ \-hitnv ] [\-f frames]
+ .SH DESCRIPTION
+ .B nyancat
+ is an animated, color, ANSI-text program that renders a loop of the
+@@ -51,6 +51,9 @@ Crop the animation to the given width.
+ .B \-H, \-\-height
+ Crop the animation to the given height.
+ .TP
++.B \-v, \-\-version
++Show the program version and exit.
++.TP
+ .B \-h, \-\-help
+ Show help message and exit.
+ .SH HOMEPAGE
+diff --git a/nyancat/src/nyancat.c b/nyancat/src/nyancat.c
+index 6989623..27bcef3 100644
+--- a/nyancat/src/nyancat.c
++++ b/nyancat/src/nyancat.c
+@@ -324,11 +324,15 @@ void send_command(int cmd, int opt) {
+ /*
+  * Print the usage / help text describing options
+  */
++#ifndef NYANCAT_VERSION
++#define NYANCAT_VERSION "1.5.2"
++#endif
++
+ void usage(char * argv[]) {
+ 	printf(
+ 			"Terminal Nyancat\n"
+ 			"\n"
+-			"usage: %s [-hitn] [-f \033[3mframes\033[0m]\n"
++			"usage: %s [-hitnv] [-f \033[3mframes\033[0m]\n"
+ 			"\n"
+ 			" -i --intro      \033[3mShow the introduction / about information at startup.\033[0m\n"
+ 			" -t --telnet     \033[3mTelnet mode.\033[0m\n"
+@@ -342,6 +346,7 @@ void usage(char * argv[]) {
+ 			" -C --max-cols   \033[3mCrop the animation from the right\033[0m\n"
+ 			" -W --width      \033[3mCrop the animation to the given width\033[0m\n"
+ 			" -H --height     \033[3mCrop the animation to the given height\033[0m\n"
++			" -v --version    \033[3mShow the program version and exit.\033[0m\n"
+ 			" -h --help       \033[3mShow this help message.\033[0m\n",
+ 			argv[0]);
+ }
+@@ -363,6 +368,7 @@ int main(int argc, char ** argv) {
+ 	/* Long option names */
+ 	static struct option long_opts[] = {
+ 		{"help",       no_argument,       0, 'h'},
++		{"version",    no_argument,       0, 'v'},
+ 		{"telnet",     no_argument,       0, 't'},
+ 		{"intro",      no_argument,       0, 'i'},
+ 		{"skip-intro", no_argument,       0, 'I'},
+@@ -381,7 +387,7 @@ int main(int argc, char ** argv) {
+ 
+ 	/* Process arguments */
+ 	int index, c;
+-	while ((c = getopt_long(argc, argv, "eshiItnf:r:R:c:C:W:H:", long_opts, &index)) != -1) {
++	while ((c = getopt_long(argc, argv, "eshiItnvf:r:R:c:C:W:H:", long_opts, &index)) != -1) {
+ 		if (!c) {
+ 			if (long_opts[index].flag == 0) {
+ 				c = long_opts[index].val;
+@@ -407,6 +413,9 @@ int main(int argc, char ** argv) {
+ 				usage(argv);
+ 				exit(0);
+ 				break;
++			case 'v': /* Show version and exit */
++				printf("nyancat %s\n", NYANCAT_VERSION);
++				exit(0);
+ 			case 'n':
+ 				show_counter = 0;
+ 				break;
+-- 
+2.50.1
+

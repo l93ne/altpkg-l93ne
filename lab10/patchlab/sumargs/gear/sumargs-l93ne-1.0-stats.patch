@@ -1,0 +1,62 @@
+diff --git a/sumargs/Makefile b/sumargs/Makefile
+index 76c685f..0716908 100644
+--- a/sumargs/Makefile
++++ b/sumargs/Makefile
+@@ -5,8 +5,8 @@ BINDIR ?= $(PREFIX)/bin
+ 
+ all: sumargs
+ 
+-sumargs: main.c
+-	$(CC) $(CFLAGS) -o $@ $^
++sumargs: main.c stats.c stats.h
++	$(CC) $(CFLAGS) -o $@ main.c stats.c
+ 
+ install: sumargs
+ 	install -D -m 755 sumargs $(DESTDIR)$(BINDIR)/sumargs
+diff --git a/sumargs/main.c b/sumargs/main.c
+index c7486f1..2aac00a 100644
+--- a/sumargs/main.c
++++ b/sumargs/main.c
+@@ -1,6 +1,7 @@
+ /* sumargs - сумма целых чисел из командной строки */
+ #include <stdio.h>
+ #include <stdlib.h>
++#include "stats.h"
+ 
+ int main(int argc, char *argv[])
+ {
+@@ -9,5 +10,6 @@ int main(int argc, char *argv[])
+     for (int i = 1; i < argc; i++)
+         sum += atol(argv[i]);
+     printf("sum: %ld\n", sum);
++    print_stats(argc - 1, sum);
+     return 0;
+ }
+diff --git a/sumargs/stats.c b/sumargs/stats.c
+new file mode 100644
+index 0000000..73506d3
+--- /dev/null
++++ b/sumargs/stats.c
+@@ -0,0 +1,10 @@
++/* stats.c - число аргументов и среднее значение */
++#include <stdio.h>
++#include "stats.h"
++
++void print_stats(int count, long sum)
++{
++    printf("count: %d\n", count);
++    if (count > 0)
++        printf("mean: %.2f\n", (double)sum / count);
++}
+diff --git a/sumargs/stats.h b/sumargs/stats.h
+new file mode 100644
+index 0000000..8d5fc85
+--- /dev/null
++++ b/sumargs/stats.h
+@@ -0,0 +1,6 @@
++#ifndef STATS_H
++#define STATS_H
++
++void print_stats(int count, long sum);
++
++#endif

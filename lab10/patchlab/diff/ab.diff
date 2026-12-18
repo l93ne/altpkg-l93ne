@@ -1,0 +1,19 @@
+diff -u conf.txt conf.txt
+--- conf.txt
++++ conf.txt
+@@ -1,12 +1,13 @@
+ # Конфигурация учебного сервиса
+ name = demo
+ version = 1.0
+-port = 8080
++port = 9090
+ host = localhost
+ log_level = info
+ log_file = /var/log/demo.log
+ max_clients = 10
+-timeout = 30
++timeout = 60
++keepalive = on
+ retries = 3
+ cache = on
+ cache_size = 64

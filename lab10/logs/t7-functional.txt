@@ -1,0 +1,2 @@
+nyancat-test: OK
+rc=0

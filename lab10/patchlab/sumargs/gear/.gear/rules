@@ -1,0 +1,2 @@
+tar: sumargs name=@name@-@version@
+copy?: *.patch

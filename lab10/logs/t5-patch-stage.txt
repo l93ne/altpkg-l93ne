@@ -1,0 +1,5 @@
++ /usr/bin/patch -p2
+patching file Makefile
+patching file main.c
+patching file stats.c
+patching file stats.h

@@ -1,0 +1,2 @@
+error: patch failed: main.c:1
+error: main.c: patch does not apply

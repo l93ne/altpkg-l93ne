@@ -1,0 +1,128 @@
+<86>Dec 18 13:09:00 userdel[59138]: delete user 'rooter'
+<86>Dec 18 13:09:00 userdel[59138]: removed shadow group 'rooter' owned by 'rooter'
+<86>Dec 18 13:09:01 groupadd[59149]: group added to /etc/group: name=rooter, GID=1001
+<86>Dec 18 13:09:01 groupadd[59149]: group added to /etc/gshadow: name=rooter
+<86>Dec 18 13:09:01 groupadd[59149]: new group: name=rooter, GID=1001
+<86>Dec 18 13:09:01 useradd[59155]: new user: name=rooter, UID=1001, GID=1001, home=/root, shell=/bin/bash, from=none
+<86>Dec 18 13:09:01 userdel[59165]: delete user 'builder'
+<86>Dec 18 13:09:01 userdel[59165]: removed group 'builder' owned by 'builder'
+<86>Dec 18 13:09:01 userdel[59165]: removed shadow group 'builder' owned by 'builder'
+<86>Dec 18 13:09:01 groupadd[59172]: group added to /etc/group: name=builder, GID=1002
+<86>Dec 18 13:09:01 groupadd[59172]: group added to /etc/gshadow: name=builder
+<86>Dec 18 13:09:01 groupadd[59172]: new group: name=builder, GID=1002
+<86>Dec 18 13:09:01 useradd[59178]: new user: name=builder, UID=1002, GID=1002, home=/usr/src, shell=/bin/bash, from=none
+Building target platforms: x86_64
+Building for target x86_64
+Wrote: /usr/src/in/srpm/nyancat-1.5.2-alt1.src.rpm (w1.gzdio)
+Installing nyancat-1.5.2-alt1.src.rpm
+Building target platforms: x86_64
+Building for target x86_64
+Executing(%prep): /bin/sh -e /usr/src/tmp/rpmb-tmp.Btmrcs
++ umask 022
++ /bin/mkdir -p /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ rm -rf nyancat-1.5.2
++ echo 'Source #0 (nyancat-1.5.2.tar):'
+Source #0 (nyancat-1.5.2.tar):
++ /bin/tar -xf /usr/src/RPM/SOURCES/nyancat-1.5.2.tar
++ cd nyancat-1.5.2
++ /bin/chmod -c -Rf u+rwX,go-w .
++ echo 'Patch #1 (0001-src-Makefile-keep-project-warnings-with-distribution.patch):'
+Patch #1 (0001-src-Makefile-keep-project-warnings-with-distribution.patch):
++ /usr/bin/patch -p2
+patching file src/Makefile
++ echo 'Patch #2 (0002-Makefile-install-into-DESTDIR-using-standard-directo.patch):'
+Patch #2 (0002-Makefile-install-into-DESTDIR-using-standard-directo.patch):
++ /usr/bin/patch -p2
+patching file Makefile
++ echo 'Patch #3 (0003-Add-v-version-option.patch):'
+Patch #3 (0003-Add-v-version-option.patch):
++ /usr/bin/patch -p2
+patching file nyancat.1
+patching file src/nyancat.c
++ exit 0
+Executing(%build): /bin/sh -e /usr/src/tmp/rpmb-tmp.F7AcG1
++ umask 022
++ /bin/mkdir -p /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ cd nyancat-1.5.2
++ make -j3 'CFLAGS=-pipe -frecord-gcc-switches -Wall -g -O2 -flto=auto'
+cd src && make all
+make[1]: Entering directory '/usr/src/RPM/BUILD/nyancat-1.5.2/src'
+cc -pipe -frecord-gcc-switches -Wall -g -O2 -flto=auto -Wall -Wextra -std=c99 -pedantic -Wwrite-strings   -c -o nyancat.o nyancat.c
+make[1]: Leaving directory '/usr/src/RPM/BUILD/nyancat-1.5.2/src'
+make[1]: Entering directory '/usr/src/RPM/BUILD/nyancat-1.5.2/src'
+cc  -pipe -frecord-gcc-switches -Wall -g -O2 -flto=auto -Wall -Wextra -std=c99 -pedantic -Wwrite-strings  nyancat.o -o nyancat
+make[1]: Leaving directory '/usr/src/RPM/BUILD/nyancat-1.5.2/src'
++ exit 0
+Executing(%install): /bin/sh -e /usr/src/tmp/rpmb-tmp.bmSc1a
++ umask 022
++ /bin/mkdir -p /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ /bin/chmod -Rf u+rwX -- /usr/src/tmp/nyancat-buildroot
++ :
++ /bin/rm -rf -- /usr/src/tmp/nyancat-buildroot
++ PATH=/usr/libexec/rpm-build:/usr/src/bin:/usr/bin:/bin:/usr/local/bin:/usr/games
++ cd nyancat-1.5.2
++ make 'INSTALL=/usr/libexec/rpm-build/install -p' install DESTDIR=/usr/src/tmp/nyancat-buildroot prefix=/usr mandir=/usr/share/man
+make: Entering directory '/usr/src/RPM/BUILD/nyancat-1.5.2'
+cd src && make all
+make[1]: Entering directory '/usr/src/RPM/BUILD/nyancat-1.5.2/src'
+make[1]: Nothing to be done for 'all'.
+make[1]: Leaving directory '/usr/src/RPM/BUILD/nyancat-1.5.2/src'
+install -D -m 755 src/nyancat /usr/src/tmp/nyancat-buildroot/usr/bin/nyancat
+install -D -m 644 nyancat.1 /usr/src/tmp/nyancat-buildroot/usr/share/man/man1/nyancat.1
+make: Leaving directory '/usr/src/RPM/BUILD/nyancat-1.5.2'
++ /usr/lib/rpm/brp-alt
+Cleaning files in /usr/src/tmp/nyancat-buildroot (auto)
+Verifying and fixing files in /usr/src/tmp/nyancat-buildroot (binconfig,pkgconfig,libtool,desktop,gnuconfig)
+Checking contents of files in /usr/src/tmp/nyancat-buildroot/ (default)
+Compressing files in /usr/src/tmp/nyancat-buildroot (auto)
+Verifying ELF objects in /usr/src/tmp/nyancat-buildroot (arch=normal,fhs=normal,lfs=relaxed,lint=relaxed,rpath=normal,stack=normal,textrel=normal,unresolved=normal)
+Splitting links to aliased files under /{,s}bin in /usr/src/tmp/nyancat-buildroot
+Executing(%check): /bin/sh -e /usr/src/tmp/rpmb-tmp.25MOEC
++ umask 022
++ /bin/mkdir -p /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ cd nyancat-1.5.2
++ ./src/nyancat --version
++ grep -qx 'nyancat 1.5.2'
++ exit 0
+Processing files: nyancat-1.5.2-alt1
+Executing(%doc): /bin/sh -e /usr/src/tmp/rpmb-tmp.jcfuwZ
++ umask 022
++ /bin/mkdir -p /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ cd nyancat-1.5.2
++ DOCDIR=/usr/src/tmp/nyancat-buildroot/usr/share/doc/nyancat-1.5.2
++ export DOCDIR
++ rm -rf /usr/src/tmp/nyancat-buildroot/usr/share/doc/nyancat-1.5.2
++ /bin/mkdir -p /usr/src/tmp/nyancat-buildroot/usr/share/doc/nyancat-1.5.2
++ cp -prL README.md CHANGELOG /usr/src/tmp/nyancat-buildroot/usr/share/doc/nyancat-1.5.2
++ chmod -R go-w /usr/src/tmp/nyancat-buildroot/usr/share/doc/nyancat-1.5.2
++ chmod -R a+rX /usr/src/tmp/nyancat-buildroot/usr/share/doc/nyancat-1.5.2
++ exit 0
+Finding Provides (using /usr/lib/rpm/find-provides)
+Executing(+autodep): /bin/sh -e /usr/src/tmp/rpmb-autodep.SVP2DG
+find-provides: running scripts (debuginfo,lib,pam,perl,pkgconfig,python,python3,shell,sysusers)
+Finding Requires (using /usr/lib/rpm/find-requires)
+Executing(+autodep): /bin/sh -e /usr/src/tmp/rpmb-autodep.OZL89h
+find-requires: running scripts (cpp,debuginfo,files,lib,pam,perl,pkgconfig,pkgconfiglib,python,python3,rpmlib,shebang,shell,static,symlinks,systemd-services)
+Requires: /lib64/ld-linux-x86-64.so.2, libc.so.6(GLIBC_2.11)(64bit), libc.so.6(GLIBC_2.2.5)(64bit), libc.so.6(GLIBC_2.3)(64bit), libc.so.6(GLIBC_2.3.4)(64bit), libc.so.6(GLIBC_2.34)(64bit), libc.so.6(GLIBC_2.4)(64bit), rtld(GNU_HASH)
+Finding debuginfo files (using /usr/lib/rpm/find-debuginfo-files)
+Executing(+autodep): /bin/sh -e /usr/src/tmp/rpmb-autodep.M1uuYW
+Creating nyancat-debuginfo package
+Processing files: nyancat-debuginfo-1.5.2-alt1
+Finding Provides (using /usr/lib/rpm/find-provides)
+Executing(+autodep): /bin/sh -e /usr/src/tmp/rpmb-autodep.7KbdKb
+find-provides: running scripts (debuginfo)
+Finding Requires (using /usr/lib/rpm/find-requires)
+Executing(+autodep): /bin/sh -e /usr/src/tmp/rpmb-autodep.R24oYE
+find-requires: running scripts (debuginfo)
+Requires: nyancat = 1.5.2-alt1, /usr/lib/debug/lib64/ld-linux-x86-64.so.2.debug, debug64(libc.so.6)
+Wrote: /usr/src/RPM/SRPMS/nyancat-1.5.2-alt1.src.rpm (w2.lzdio)
+Wrote: /usr/src/RPM/RPMS/x86_64/nyancat-1.5.2-alt1.x86_64.rpm (w2.lzdio)
+Wrote: /usr/src/RPM/RPMS/x86_64/nyancat-debuginfo-1.5.2-alt1.x86_64.rpm (w2.lzdio)
+1.81user 2.44system 0:08.37elapsed 50%CPU (0avgtext+0avgdata 30800maxresident)k
+8inputs+2672outputs (0major+164903minor)pagefaults 0swaps

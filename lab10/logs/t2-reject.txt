@@ -1,0 +1,9 @@
+--- mid.txt	2026-12-18 15:28:40.903894835 +0300
++++ new.txt	2026-12-18 15:27:57.458649430 +0300
+@@ -16,5 +16,5 @@
+ pid_file = /run/demo.pid
+ data_dir = /var/lib/demo
+ tmp_dir = /tmp
+-locale = C
++locale = ru_RU.UTF-8
+ # конец файла

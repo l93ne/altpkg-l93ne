@@ -1,0 +1,13 @@
+== orig
+Hunk #1 succeeded at 1.
+Hunk #1 succeeded at 16.
+rc=0
+== v-shift
+Hunk #1 succeeded at 2 with fuzz 1 (offset 1 line).
+Hunk #1 succeeded at 17 (offset 1 line).
+rc=0
+== v-broken
+Hunk #1 succeeded at 1.
+Hunk #1 FAILED at 16.
+1 out of 1 hunk FAILED -- saving rejects to file t.txt.rej
+rc=1

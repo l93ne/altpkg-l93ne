@@ -1,0 +1,36 @@
+From 5f2ca852cf1c791f7ff09ebd040d20ccfaa0ed83 Mon Sep 17 00:00:00 2001
+From: l93ne <l93ne@altlinux.org>
+Date: Fri, 18 Dec 2026 16:02:55 +0300
+Subject: [PATCH 2/3] Makefile: install into DESTDIR using standard directories
+
+---
+ nyancat/Makefile | 7 +++++--
+ 1 file changed, 5 insertions(+), 2 deletions(-)
+
+diff --git a/nyancat/Makefile b/nyancat/Makefile
+index 1dd50ef..bda9c39 100644
+--- a/nyancat/Makefile
++++ b/nyancat/Makefile
+@@ -2,6 +2,9 @@ package = nyancat
+ version = 1.5.2
+ tarname = $(package)
+ distdir = $(tarname)-$(version)
++prefix ?= /usr
++bindir ?= $(prefix)/bin
++mandir ?= $(prefix)/share/man
+ 
+ all clean check nyancat:
+ 	cd src && $(MAKE) $@
+@@ -33,7 +36,7 @@ distcheck: $(distdir).tar.gz
+ 	@echo "*** Package $(distdir).tar.gz is ready for distribution."
+ 
+ install: all
+-	install src/nyancat /usr/bin/${package}
+-	gzip -9 -c < nyancat.1 > /usr/share/man/man1/nyancat.1.gz
++	install -D -m 755 src/nyancat $(DESTDIR)$(bindir)/$(package)
++	install -D -m 644 nyancat.1 $(DESTDIR)$(mandir)/man1/nyancat.1
+ 
+ .PHONY: FORCE all clean check dist distcheck install
+-- 
+2.50.1
+

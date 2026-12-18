@@ -1,0 +1,71 @@
+<86>Dec 18 12:49:17 userdel[34951]: delete user 'rooter'
+<86>Dec 18 12:49:17 userdel[34951]: removed group 'rooter' owned by 'rooter'
+<86>Dec 18 12:49:17 userdel[34951]: removed shadow group 'rooter' owned by 'rooter'
+<86>Dec 18 12:49:17 groupadd[34966]: group added to /etc/group: name=rooter, GID=1003
+<86>Dec 18 12:49:17 groupadd[34966]: group added to /etc/gshadow: name=rooter
+<86>Dec 18 12:49:17 groupadd[34966]: new group: name=rooter, GID=1003
+<86>Dec 18 12:49:17 useradd[34973]: new user: name=rooter, UID=1003, GID=1003, home=/root, shell=/bin/bash, from=none
+<86>Dec 18 12:49:17 userdel[34983]: delete user 'builder'
+<86>Dec 18 12:49:17 userdel[34983]: removed group 'builder' owned by 'builder'
+<86>Dec 18 12:49:17 userdel[34983]: removed shadow group 'builder' owned by 'builder'
+<86>Dec 18 12:49:18 groupadd[34990]: group added to /etc/group: name=builder, GID=1004
+<86>Dec 18 12:49:18 groupadd[34990]: group added to /etc/gshadow: name=builder
+<86>Dec 18 12:49:18 groupadd[34990]: new group: name=builder, GID=1004
+<86>Dec 18 12:49:18 useradd[34996]: new user: name=builder, UID=1004, GID=1004, home=/usr/src, shell=/bin/bash, from=none
+Building target platforms: x86_64
+Building for target x86_64
+Wrote: /usr/src/in/srpm/sumargs-l93ne-1.0-alt1.src.rpm (w1.gzdio)
+Installing sumargs-l93ne-1.0-alt1.src.rpm
+Building target platforms: x86_64
+Building for target x86_64
+Executing(%prep): /bin/sh -e /usr/src/tmp/rpmb-tmp.4Y46eC
++ umask 022
++ /bin/mkdir -p /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ rm -rf sumargs-l93ne-1.0
++ echo 'Source #0 (sumargs-l93ne-1.0.tar):'
+Source #0 (sumargs-l93ne-1.0.tar):
++ /bin/tar -xf /usr/src/RPM/SOURCES/sumargs-l93ne-1.0.tar
++ cd sumargs-l93ne-1.0
++ /bin/chmod -c -Rf u+rwX,go-w .
++ echo 'Patch #1 (sumargs-l93ne-1.0-stats.patch):'
+Patch #1 (sumargs-l93ne-1.0-stats.patch):
++ /usr/bin/patch -p1
+can't find file to patch at input line 5
+Perhaps you used the wrong -p or --strip option?
+The text leading up to this was:
+--------------------------
+|diff --git a/sumargs/Makefile b/sumargs/Makefile
+|index 76c685f..0716908 100644
+|--- a/sumargs/Makefile
+|+++ b/sumargs/Makefile
+--------------------------
+File to patch: 
+Skip this patch? [y] 
+Skipping patch.
+1 out of 1 hunk ignored
+can't find file to patch at input line 20
+Perhaps you used the wrong -p or --strip option?
+The text leading up to this was:
+--------------------------
+|diff --git a/sumargs/main.c b/sumargs/main.c
+|index c7486f1..2aac00a 100644
+|--- a/sumargs/main.c
+|+++ b/sumargs/main.c
+--------------------------
+File to patch: 
+Skip this patch? [y] 
+Skipping patch.
+2 out of 2 hunks ignored
+patching file sumargs/stats.c
+patching file sumargs/stats.h
+error: Bad exit status from /usr/src/tmp/rpmb-tmp.4Y46eC (%prep)
+
+
+RPM build errors:
+    Bad exit status from /usr/src/tmp/rpmb-tmp.4Y46eC (%prep)
+Command exited with non-zero status 1
+0.04user 0.05system 0:00.10elapsed 94%CPU (0avgtext+0avgdata 4216maxresident)k
+0inputs+104outputs (0major+3644minor)pagefaults 0swaps
+hsh-rebuild: rebuild of `pkg.tar' failed.

@@ -1,0 +1,5 @@
+/usr/bin/nyancat
+/usr/share/doc/nyancat-1.5.2
+/usr/share/doc/nyancat-1.5.2/CHANGELOG
+/usr/share/doc/nyancat-1.5.2/README.md
+/usr/share/man/man1/nyancat.1.xz

@@ -1,0 +1,11 @@
+--- orig.txt	2026-12-18 15:27:08.660420158 +0300
++++ new.txt	2026-12-18 15:27:38.097973073 +0300
+@@ -1,7 +1,7 @@
+ # Конфигурация учебного сервиса
+ name = demo
+ version = 1.0
+-port = 8080
++port = 9090
+ host = localhost
+ log_level = info
+ log_file = /var/log/demo.log
