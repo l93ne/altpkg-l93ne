@@ -1,0 +1,539 @@
+320188 execve("/usr/bin/sh", ["sh", "-c", "ls / | wc -l; date +%Y > /dev/nu"...], 0x7ffc3e450eb8 /* 37 vars */) = 0
+320188 brk(NULL)                        = 0x558a8b553000
+320188 access("/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory)
+320188 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+320188 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=87239, ...}, AT_EMPTY_PATH) = 0
+320188 mmap(NULL, 87239, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f5c88cb7000
+320188 close(3)                         = 0
+320188 openat(AT_FDCWD, "/lib64/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+320188 read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0P~\2\0\0\0\0\0"..., 832) = 832
+320188 pread64(3, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 784, 64) = 784
+320188 newfstatat(3, "", {st_mode=S_IFREG|0755, st_size=1946536, ...}, AT_EMPTY_PATH) = 0
+320188 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f5c88cb5000
+320188 pread64(3, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 784, 64) = 784
+320188 mmap(NULL, 1998288, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x7f5c88acd000
+320188 mmap(0x7f5c88af3000, 1417216, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x26000) = 0x7f5c88af3000
+320188 mmap(0x7f5c88c4d000, 348160, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x180000) = 0x7f5c88c4d000
+320188 mmap(0x7f5c88ca2000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1d4000) = 0x7f5c88ca2000
+320188 mmap(0x7f5c88ca8000, 52688, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7f5c88ca8000
+320188 close(3)                         = 0
+320188 mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f5c88aca000
+320188 arch_prctl(ARCH_SET_FS, 0x7f5c88aca740) = 0
+320188 set_tid_address(0x7f5c88acaa10)  = 320188
+320188 set_robust_list(0x7f5c88acaa20, 24) = 0
+320188 rseq(0x7f5c88acb060, 0x20, 0, 0x53053053) = 0
+320188 mprotect(0x7f5c88ca2000, 16384, PROT_READ) = 0
+320188 mprotect(0x558a87aff000, 8192, PROT_READ) = 0
+320188 mprotect(0x7f5c88d05000, 8192, PROT_READ) = 0
+320188 prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+320188 munmap(0x7f5c88cb7000, 87239)    = 0
+320188 openat(AT_FDCWD, "/dev/tty", O_RDWR|O_NONBLOCK) = 3
+320188 close(3)                         = 0
+320188 getrandom("\xdf\x76\x90\x8a\xaf\x9e\x3a\xa3", 8, GRND_NONBLOCK) = 8
+320188 brk(NULL)                        = 0x558a8b553000
+320188 brk(0x558a8b574000)              = 0x558a8b574000
+320188 getuid()                         = 1000
+320188 getgid()                         = 1000
+320188 geteuid()                        = 1000
+320188 getegid()                        = 1000
+320188 rt_sigprocmask(SIG_BLOCK, NULL, [], 8) = 0
+320188 sysinfo({uptime=17607, loads=[224, 1888, 7648], totalram=3143680000, freeram=197435392, sharedram=16879616, bufferram=43024384, totalswap=6286209024, freeswap=5847191552, procs=666, totalhigh=0, freehigh=0, mem_unit=1}) = 0
+320188 rt_sigaction(SIGCHLD, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f5c88b0aa20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+320188 rt_sigaction(SIGCHLD, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f5c88b0aa20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f5c88b0aa20}, 8) = 0
+320188 rt_sigaction(SIGINT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+320188 rt_sigaction(SIGINT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20}, 8) = 0
+320188 rt_sigaction(SIGQUIT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+320188 rt_sigaction(SIGQUIT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20}, 8) = 0
+320188 rt_sigaction(SIGTSTP, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+320188 rt_sigaction(SIGTSTP, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20}, 8) = 0
+320188 rt_sigaction(SIGTTIN, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+320188 rt_sigaction(SIGTTIN, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20}, 8) = 0
+320188 rt_sigaction(SIGTTOU, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+320188 rt_sigaction(SIGTTOU, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20}, 8) = 0
+320188 rt_sigprocmask(SIG_BLOCK, NULL, [], 8) = 0
+320188 rt_sigaction(SIGQUIT, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20}, 8) = 0
+320188 uname({sysname="Linux", nodename="alt", ...}) = 0
+320188 newfstatat(AT_FDCWD, "/home/user/altpkg-l93ne/lab07/sources", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+320188 newfstatat(AT_FDCWD, ".", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+320188 newfstatat(AT_FDCWD, "/home", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+320188 newfstatat(AT_FDCWD, "/home/user", {st_mode=S_IFDIR|0700, st_size=4096, ...}, 0) = 0
+320188 newfstatat(AT_FDCWD, "/home/user/altpkg-l93ne", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+320188 newfstatat(AT_FDCWD, "/home/user/altpkg-l93ne/lab07", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+320188 newfstatat(AT_FDCWD, "/home/user/altpkg-l93ne/lab07/sources", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+320188 newfstatat(AT_FDCWD, "/home/user/altpkg-l93ne", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+320188 getpid()                         = 320188
+320188 getppid()                        = 320186
+320188 newfstatat(AT_FDCWD, ".", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+320188 newfstatat(AT_FDCWD, "/home/user/bin/sh", 0x7ffd25825ca0, 0) = -1 ENOENT (No such file or directory)
+320188 newfstatat(AT_FDCWD, "/usr/bin/sh", {st_mode=S_IFREG|0755, st_size=881560, ...}, 0) = 0
+320188 newfstatat(AT_FDCWD, "/usr/bin/sh", {st_mode=S_IFREG|0755, st_size=881560, ...}, 0) = 0
+320188 geteuid()                        = 1000
+320188 getegid()                        = 1000
+320188 getuid()                         = 1000
+320188 getgid()                         = 1000
+320188 access("/usr/bin/sh", X_OK)      = 0
+320188 newfstatat(AT_FDCWD, "/usr/bin/sh", {st_mode=S_IFREG|0755, st_size=881560, ...}, 0) = 0
+320188 geteuid()                        = 1000
+320188 getegid()                        = 1000
+320188 getuid()                         = 1000
+320188 getgid()                         = 1000
+320188 access("/usr/bin/sh", R_OK)      = 0
+320188 getpid()                         = 320188
+320188 getppid()                        = 320186
+320188 getpid()                         = 320188
+320188 getppid()                        = 320186
+320188 getpgrp()                        = 320186
+320188 ioctl(2, TIOCGPGRP, [320186])    = 0
+320188 rt_sigaction(SIGCHLD, {sa_handler=0x558a87a79650, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f5c88b0aa20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f5c88b0aa20}, 8) = 0
+320188 prlimit64(0, RLIMIT_NPROC, NULL, {rlim_cur=4*1024, rlim_max=5*1024}) = 0
+320188 rt_sigprocmask(SIG_BLOCK, NULL, [], 8) = 0
+320188 rt_sigprocmask(SIG_BLOCK, NULL, [], 8) = 0
+320188 rt_sigprocmask(SIG_BLOCK, [CHLD], [], 8) = 0
+320188 fcntl(0, F_GETFD)                = 0
+320188 pipe2([3, 4], 0)                 = 0
+320188 rt_sigprocmask(SIG_BLOCK, NULL, [CHLD], 8) = 0
+320188 rt_sigprocmask(SIG_BLOCK, [INT TERM CHLD], [CHLD], 8) = 0
+320188 clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x7f5c88acaa10) = 320191
+320191 set_robust_list(0x7f5c88acaa20, 24 <unfinished ...>
+320188 rt_sigprocmask(SIG_SETMASK, [CHLD] <unfinished ...>
+320191 <... set_robust_list resumed>)   = 0
+320188 <... rt_sigprocmask resumed>, NULL, 8) = 0
+320191 getpid( <unfinished ...>
+320188 close(4 <unfinished ...>
+320191 <... getpid resumed>)            = 320191
+320188 <... close resumed>)             = 0
+320191 rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+320188 close(4 <unfinished ...>
+320191 <... rt_sigprocmask resumed>, NULL, 8) = 0
+320188 <... close resumed>)             = -1 EBADF (Bad file descriptor)
+320191 rt_sigaction(SIGTSTP, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20} <unfinished ...>
+320188 rt_sigprocmask(SIG_BLOCK, NULL, [CHLD], 8) = 0
+320191 <... rt_sigaction resumed>, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20}, 8) = 0
+320188 rt_sigprocmask(SIG_BLOCK, [INT TERM CHLD] <unfinished ...>
+320191 rt_sigaction(SIGTTIN, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20} <unfinished ...>
+320188 <... rt_sigprocmask resumed>, [CHLD], 8) = 0
+320191 <... rt_sigaction resumed>, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20}, 8) = 0
+320188 clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD <unfinished ...>
+320191 rt_sigaction(SIGTTOU, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20}, 8) = 0
+320188 <... clone resumed>, child_tidptr=0x7f5c88acaa10) = 320192
+320191 close(3 <unfinished ...>
+320188 rt_sigprocmask(SIG_SETMASK, [CHLD] <unfinished ...>
+320192 set_robust_list(0x7f5c88acaa20, 24 <unfinished ...>
+320191 <... close resumed>)             = 0
+320188 <... rt_sigprocmask resumed>, NULL, 8) = 0
+320192 <... set_robust_list resumed>)   = 0
+320191 dup2(4, 1 <unfinished ...>
+320188 close(3 <unfinished ...>
+320192 getpid( <unfinished ...>
+320191 <... dup2 resumed>)              = 1
+320188 <... close resumed>)             = 0
+320192 <... getpid resumed>)            = 320192
+320191 close(4 <unfinished ...>
+320188 rt_sigprocmask(SIG_BLOCK, [CHLD] <unfinished ...>
+320191 <... close resumed>)             = 0
+320192 rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+320188 <... rt_sigprocmask resumed>, [CHLD], 8) = 0
+320192 <... rt_sigprocmask resumed>, NULL, 8) = 0
+320192 rt_sigaction(SIGTSTP, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20}, 8) = 0
+320188 rt_sigprocmask(SIG_SETMASK, [CHLD] <unfinished ...>
+320191 newfstatat(AT_FDCWD, "." <unfinished ...>
+320188 <... rt_sigprocmask resumed>, NULL, 8) = 0
+320192 rt_sigaction(SIGTTIN, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20} <unfinished ...>
+320191 <... newfstatat resumed>, {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+320188 rt_sigprocmask(SIG_BLOCK, [CHLD] <unfinished ...>
+320192 <... rt_sigaction resumed>, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20}, 8) = 0
+320191 newfstatat(AT_FDCWD, "/home/user/bin/ls" <unfinished ...>
+320188 <... rt_sigprocmask resumed>, [CHLD], 8) = 0
+320192 rt_sigaction(SIGTTOU, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20} <unfinished ...>
+320191 <... newfstatat resumed>, 0x7ffd258256c0, 0) = -1 ENOENT (No such file or directory)
+320188 rt_sigaction(SIGINT, {sa_handler=0x558a87a7bfd0, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20} <unfinished ...>
+320192 <... rt_sigaction resumed>, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20}, 8) = 0
+320191 newfstatat(AT_FDCWD, "/usr/bin/ls" <unfinished ...>
+320188 <... rt_sigaction resumed>, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20}, 8) = 0
+320192 dup2(3, 0 <unfinished ...>
+320191 <... newfstatat resumed>, {st_mode=S_IFREG|0755, st_size=138112, ...}, 0) = 0
+320188 wait4(-1 <unfinished ...>
+320192 <... dup2 resumed>)              = 0
+320191 newfstatat(AT_FDCWD, "/usr/bin/ls" <unfinished ...>
+320192 close(3 <unfinished ...>
+320191 <... newfstatat resumed>, {st_mode=S_IFREG|0755, st_size=138112, ...}, 0) = 0
+320192 <... close resumed>)             = 0
+320191 geteuid( <unfinished ...>
+320192 newfstatat(AT_FDCWD, "." <unfinished ...>
+320191 <... geteuid resumed>)           = 1000
+320192 <... newfstatat resumed>, {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+320191 getegid( <unfinished ...>
+320192 newfstatat(AT_FDCWD, "/home/user/bin/wc" <unfinished ...>
+320191 <... getegid resumed>)           = 1000
+320192 <... newfstatat resumed>, 0x7ffd258256c0, 0) = -1 ENOENT (No such file or directory)
+320191 getuid( <unfinished ...>
+320192 newfstatat(AT_FDCWD, "/usr/bin/wc" <unfinished ...>
+320191 <... getuid resumed>)            = 1000
+320192 <... newfstatat resumed>, {st_mode=S_IFREG|0755, st_size=51696, ...}, 0) = 0
+320191 getgid( <unfinished ...>
+320192 newfstatat(AT_FDCWD, "/usr/bin/wc" <unfinished ...>
+320191 <... getgid resumed>)            = 1000
+320192 <... newfstatat resumed>, {st_mode=S_IFREG|0755, st_size=51696, ...}, 0) = 0
+320191 access("/usr/bin/ls", X_OK <unfinished ...>
+320192 geteuid( <unfinished ...>
+320191 <... access resumed>)            = 0
+320192 <... geteuid resumed>)           = 1000
+320191 newfstatat(AT_FDCWD, "/usr/bin/ls" <unfinished ...>
+320192 getegid( <unfinished ...>
+320191 <... newfstatat resumed>, {st_mode=S_IFREG|0755, st_size=138112, ...}, 0) = 0
+320192 <... getegid resumed>)           = 1000
+320191 geteuid( <unfinished ...>
+320192 getuid( <unfinished ...>
+320191 <... geteuid resumed>)           = 1000
+320192 <... getuid resumed>)            = 1000
+320191 getegid( <unfinished ...>
+320192 getgid( <unfinished ...>
+320191 <... getegid resumed>)           = 1000
+320192 <... getgid resumed>)            = 1000
+320191 getuid( <unfinished ...>
+320192 access("/usr/bin/wc", X_OK <unfinished ...>
+320191 <... getuid resumed>)            = 1000
+320192 <... access resumed>)            = 0
+320191 getgid( <unfinished ...>
+320192 newfstatat(AT_FDCWD, "/usr/bin/wc" <unfinished ...>
+320191 <... getgid resumed>)            = 1000
+320192 <... newfstatat resumed>, {st_mode=S_IFREG|0755, st_size=51696, ...}, 0) = 0
+320191 access("/usr/bin/ls", R_OK <unfinished ...>
+320192 geteuid( <unfinished ...>
+320191 <... access resumed>)            = 0
+320192 <... geteuid resumed>)           = 1000
+320191 rt_sigaction(SIGINT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20} <unfinished ...>
+320192 getegid( <unfinished ...>
+320191 <... rt_sigaction resumed>, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20}, 8) = 0
+320192 <... getegid resumed>)           = 1000
+320192 getuid()                         = 1000
+320192 getgid()                         = 1000
+320192 access("/usr/bin/wc", R_OK)      = 0
+320191 rt_sigaction(SIGQUIT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20} <unfinished ...>
+320192 rt_sigaction(SIGINT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20}, 8) = 0
+320192 rt_sigaction(SIGQUIT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20}, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20}, 8) = 0
+320191 <... rt_sigaction resumed>, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20}, 8) = 0
+320192 rt_sigaction(SIGCHLD, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f5c88b0aa20} <unfinished ...>
+320191 rt_sigaction(SIGCHLD, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f5c88b0aa20} <unfinished ...>
+320192 <... rt_sigaction resumed>, {sa_handler=0x558a87a79650, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f5c88b0aa20}, 8) = 0
+320191 <... rt_sigaction resumed>, {sa_handler=0x558a87a79650, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f5c88b0aa20}, 8) = 0
+320192 execve("/usr/bin/wc", ["wc", "-l"], 0x558a8b562440 /* 37 vars */ <unfinished ...>
+320191 execve("/usr/bin/ls", ["ls", "/"], 0x558a8b562440 /* 37 vars */ <unfinished ...>
+320192 <... execve resumed>)            = 0
+320191 <... execve resumed>)            = 0
+320192 brk(NULL <unfinished ...>
+320191 brk(NULL <unfinished ...>
+320192 <... brk resumed>)               = 0x55b12cf59000
+320191 <... brk resumed>)               = 0x55e6daada000
+320192 access("/etc/ld.so.preload", R_OK <unfinished ...>
+320191 access("/etc/ld.so.preload", R_OK <unfinished ...>
+320192 <... access resumed>)            = -1 ENOENT (No such file or directory)
+320191 <... access resumed>)            = -1 ENOENT (No such file or directory)
+320192 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC <unfinished ...>
+320191 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC <unfinished ...>
+320192 <... openat resumed>)            = 3
+320191 <... openat resumed>)            = 3
+320192 newfstatat(3, "" <unfinished ...>
+320191 newfstatat(3, "" <unfinished ...>
+320192 <... newfstatat resumed>, {st_mode=S_IFREG|0644, st_size=87239, ...}, AT_EMPTY_PATH) = 0
+320191 <... newfstatat resumed>, {st_mode=S_IFREG|0644, st_size=87239, ...}, AT_EMPTY_PATH) = 0
+320192 mmap(NULL, 87239, PROT_READ, MAP_PRIVATE, 3, 0 <unfinished ...>
+320191 mmap(NULL, 87239, PROT_READ, MAP_PRIVATE, 3, 0 <unfinished ...>
+320192 <... mmap resumed>)              = 0x7f92dd5b3000
+320191 <... mmap resumed>)              = 0x7f40ef02c000
+320192 close(3 <unfinished ...>
+320191 close(3 <unfinished ...>
+320192 <... close resumed>)             = 0
+320191 <... close resumed>)             = 0
+320192 openat(AT_FDCWD, "/lib64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+320191 openat(AT_FDCWD, "/lib64/libtinfo.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+320192 <... openat resumed>)            = 3
+320191 <... openat resumed>)            = 3
+320192 read(3 <unfinished ...>
+320191 read(3 <unfinished ...>
+320192 <... read resumed>, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0P~\2\0\0\0\0\0"..., 832) = 832
+320192 pread64(3 <unfinished ...>
+320191 <... read resumed>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+320192 <... pread64 resumed>, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 784, 64) = 784
+320192 newfstatat(3, "" <unfinished ...>
+320191 newfstatat(3, "" <unfinished ...>
+320192 <... newfstatat resumed>, {st_mode=S_IFREG|0755, st_size=1946536, ...}, AT_EMPTY_PATH) = 0
+320191 <... newfstatat resumed>, {st_mode=S_IFREG|0644, st_size=213720, ...}, AT_EMPTY_PATH) = 0
+320192 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+320191 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+320192 <... mmap resumed>)              = 0x7f92dd5b1000
+320192 pread64(3 <unfinished ...>
+320191 <... mmap resumed>)              = 0x7f40ef02a000
+320192 <... pread64 resumed>, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 784, 64) = 784
+320191 mmap(NULL, 216768, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0 <unfinished ...>
+320192 mmap(NULL, 1998288, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0 <unfinished ...>
+320191 <... mmap resumed>)              = 0x7f40eeff5000
+320192 <... mmap resumed>)              = 0x7f92dd3c9000
+320191 mmap(0x7f40ef004000, 77824, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0xf000 <unfinished ...>
+320192 mmap(0x7f92dd3ef000, 1417216, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x26000 <unfinished ...>
+320191 <... mmap resumed>)              = 0x7f40ef004000
+320192 <... mmap resumed>)              = 0x7f92dd3ef000
+320191 mmap(0x7f40ef017000, 57344, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x22000 <unfinished ...>
+320192 mmap(0x7f92dd549000, 348160, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x180000 <unfinished ...>
+320191 <... mmap resumed>)              = 0x7f40ef017000
+320192 <... mmap resumed>)              = 0x7f92dd549000
+320191 mmap(0x7f40ef025000, 20480, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x2f000 <unfinished ...>
+320192 mmap(0x7f92dd59e000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1d4000 <unfinished ...>
+320191 <... mmap resumed>)              = 0x7f40ef025000
+320192 <... mmap resumed>)              = 0x7f92dd59e000
+320191 close(3 <unfinished ...>
+320192 mmap(0x7f92dd5a4000, 52688, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7f92dd5a4000
+320191 <... close resumed>)             = 0
+320192 close(3 <unfinished ...>
+320191 openat(AT_FDCWD, "/lib64/libselinux.so.1", O_RDONLY|O_CLOEXEC <unfinished ...>
+320192 <... close resumed>)             = 0
+320191 <... openat resumed>)            = 3
+320192 mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+320191 read(3 <unfinished ...>
+320192 <... mmap resumed>)              = 0x7f92dd3c6000
+320192 arch_prctl(ARCH_SET_FS, 0x7f92dd3c6740 <unfinished ...>
+320191 <... read resumed>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+320192 <... arch_prctl resumed>)        = 0
+320191 newfstatat(3, "" <unfinished ...>
+320192 set_tid_address(0x7f92dd3c6a10)  = 320192
+320191 <... newfstatat resumed>, {st_mode=S_IFREG|0644, st_size=188832, ...}, AT_EMPTY_PATH) = 0
+320192 set_robust_list(0x7f92dd3c6a20, 24 <unfinished ...>
+320191 mmap(NULL, 200248, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0 <unfinished ...>
+320192 <... set_robust_list resumed>)   = 0
+320191 <... mmap resumed>)              = 0x7f40eefc4000
+320192 rseq(0x7f92dd3c7060, 0x20, 0, 0x53053053 <unfinished ...>
+320191 mmap(0x7f40eefcb000, 122880, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x7000 <unfinished ...>
+320192 <... rseq resumed>)              = 0
+320191 <... mmap resumed>)              = 0x7f40eefcb000
+320192 mprotect(0x7f92dd59e000, 16384, PROT_READ <unfinished ...>
+320191 mmap(0x7f40eefe9000, 32768, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x25000 <unfinished ...>
+320192 <... mprotect resumed>)          = 0
+320191 <... mmap resumed>)              = 0x7f40eefe9000
+320192 mprotect(0x55b1195e0000, 4096, PROT_READ <unfinished ...>
+320191 mmap(0x7f40eeff1000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x2c000 <unfinished ...>
+320192 <... mprotect resumed>)          = 0
+320191 <... mmap resumed>)              = 0x7f40eeff1000
+320192 mprotect(0x7f92dd601000, 8192, PROT_READ <unfinished ...>
+320191 mmap(0x7f40eeff3000, 7736, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+320192 <... mprotect resumed>)          = 0
+320191 <... mmap resumed>)              = 0x7f40eeff3000
+320192 prlimit64(0, RLIMIT_STACK, NULL <unfinished ...>
+320191 close(3 <unfinished ...>
+320192 <... prlimit64 resumed>, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+320191 <... close resumed>)             = 0
+320192 munmap(0x7f92dd5b3000, 87239)    = 0
+320191 openat(AT_FDCWD, "/lib64/libcap.so.2", O_RDONLY|O_CLOEXEC) = 3
+320192 getrandom( <unfinished ...>
+320191 read(3 <unfinished ...>
+320192 <... getrandom resumed>"\xfd\x65\x6e\xad\x45\x07\xb7\xa3", 8, GRND_NONBLOCK) = 8
+320191 <... read resumed>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\240x\0\0\0\0\0\0"..., 832) = 832
+320192 brk(NULL <unfinished ...>
+320191 newfstatat(3, "" <unfinished ...>
+320192 <... brk resumed>)               = 0x55b12cf59000
+320191 <... newfstatat resumed>, {st_mode=S_IFREG|0755, st_size=48072, ...}, AT_EMPTY_PATH) = 0
+320192 brk(0x55b12cf7a000 <unfinished ...>
+320191 mmap(NULL, 45704, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0 <unfinished ...>
+320192 <... brk resumed>)               = 0x55b12cf7a000
+320191 <... mmap resumed>)              = 0x7f40eefb8000
+320192 fadvise64(0, 0, 0, POSIX_FADV_SEQUENTIAL <unfinished ...>
+320191 mmap(0x7f40eefbb000, 20480, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x3000 <unfinished ...>
+320192 <... fadvise64 resumed>)         = -1 ESPIPE (Illegal seek)
+320191 <... mmap resumed>)              = 0x7f40eefbb000
+320192 read(0 <unfinished ...>
+320191 mmap(0x7f40eefc0000, 8192, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x8000) = 0x7f40eefc0000
+320191 mmap(0x7f40eefc2000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0xa000) = 0x7f40eefc2000
+320191 close(3)                         = 0
+320191 openat(AT_FDCWD, "/lib64/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+320191 read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0P~\2\0\0\0\0\0"..., 832) = 832
+320191 pread64(3, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 784, 64) = 784
+320191 newfstatat(3, "", {st_mode=S_IFREG|0755, st_size=1946536, ...}, AT_EMPTY_PATH) = 0
+320191 pread64(3, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 784, 64) = 784
+320191 mmap(NULL, 1998288, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x7f40eedd0000
+320191 mmap(0x7f40eedf6000, 1417216, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x26000) = 0x7f40eedf6000
+320191 mmap(0x7f40eef50000, 348160, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x180000) = 0x7f40eef50000
+320191 mmap(0x7f40eefa5000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1d4000) = 0x7f40eefa5000
+320191 mmap(0x7f40eefab000, 52688, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7f40eefab000
+320191 close(3)                         = 0
+320191 openat(AT_FDCWD, "/lib64/libpcre2-8.so.0", O_RDONLY|O_CLOEXEC) = 3
+320191 read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+320191 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=690912, ...}, AT_EMPTY_PATH) = 0
+320191 mmap(NULL, 688888, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x7f40eed27000
+320191 mmap(0x7f40eed2a000, 483328, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x3000) = 0x7f40eed2a000
+320191 mmap(0x7f40eeda0000, 188416, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x79000) = 0x7f40eeda0000
+320191 mmap(0x7f40eedce000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0xa7000) = 0x7f40eedce000
+320191 close(3)                         = 0
+320191 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f40eed25000
+320191 mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f40eed22000
+320191 arch_prctl(ARCH_SET_FS, 0x7f40eed22800) = 0
+320191 set_tid_address(0x7f40eed22ad0)  = 320191
+320191 set_robust_list(0x7f40eed22ae0, 24) = 0
+320191 rseq(0x7f40eed23120, 0x20, 0, 0x53053053) = 0
+320191 mprotect(0x7f40eefa5000, 16384, PROT_READ) = 0
+320191 mprotect(0x7f40eedce000, 4096, PROT_READ) = 0
+320191 mprotect(0x7f40eefc2000, 4096, PROT_READ) = 0
+320191 mprotect(0x7f40eeff1000, 4096, PROT_READ) = 0
+320191 mprotect(0x7f40ef025000, 16384, PROT_READ) = 0
+320191 mprotect(0x55e6c132d000, 8192, PROT_READ) = 0
+320191 mprotect(0x7f40ef07a000, 8192, PROT_READ) = 0
+320191 prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+320191 munmap(0x7f40ef02c000, 87239)    = 0
+320191 prctl(PR_CAPBSET_READ, CAP_MAC_OVERRIDE) = 1
+320191 prctl(PR_CAPBSET_READ, 0x30 /* CAP_??? */) = -1 EINVAL (Invalid argument)
+320191 prctl(PR_CAPBSET_READ, CAP_CHECKPOINT_RESTORE) = 1
+320191 prctl(PR_CAPBSET_READ, 0x2c /* CAP_??? */) = -1 EINVAL (Invalid argument)
+320191 prctl(PR_CAPBSET_READ, 0x2a /* CAP_??? */) = -1 EINVAL (Invalid argument)
+320191 prctl(PR_CAPBSET_READ, 0x29 /* CAP_??? */) = -1 EINVAL (Invalid argument)
+320191 statfs("/sys/fs/selinux", 0x7ffc40e34dd0) = -1 ENOENT (No such file or directory)
+320191 statfs("/selinux", {f_type=EXT2_SUPER_MAGIC, f_bsize=4096, f_blocks=4894420, f_bfree=755219, f_bavail=500256, f_files=1256640, f_ffree=1007399, f_fsid={val=[0x85bfcc21, 0xe365d426]}, f_namelen=255, f_frsize=4096, f_flags=ST_VALID|ST_RELATIME}) = 0
+320191 getrandom("\x52\x17\x52\x36\xef\xdd\x29\xb2", 8, GRND_NONBLOCK) = 8
+320191 brk(NULL)                        = 0x55e6daada000
+320191 brk(0x55e6daafb000)              = 0x55e6daafb000
+320191 openat(AT_FDCWD, "/proc/filesystems", O_RDONLY|O_CLOEXEC) = 3
+320191 newfstatat(3, "", {st_mode=S_IFREG|0444, st_size=0, ...}, AT_EMPTY_PATH) = 0
+320191 read(3, "nodev\tsysfs\nnodev\ttmpfs\nnodev\tbd"..., 1024) = 320
+320191 read(3, "", 1024)                = 0
+320191 close(3)                         = 0
+320191 access("/etc/selinux/config", F_OK) = -1 ENOENT (No such file or directory)
+320191 ioctl(1, TCGETS, 0x7ffc40e34c70) = -1 ENOTTY (Inappropriate ioctl for device)
+320191 statx(AT_FDCWD, "/", AT_STATX_SYNC_AS_STAT|AT_NO_AUTOMOUNT, STATX_MODE, {stx_mask=STATX_BASIC_STATS|STATX_MNT_ID, stx_attributes=STATX_ATTR_MOUNT_ROOT, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0
+320191 openat(AT_FDCWD, "/", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3
+320191 newfstatat(3, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+320191 getdents64(3, 0x55e6daadfc80 /* 24 entries */, 32768) = 616
+320191 getdents64(3, 0x55e6daadfc80 /* 0 entries */, 32768) = 0
+320191 close(3)                         = 0
+320191 newfstatat(1, "", {st_mode=S_IFIFO|0600, st_size=0, ...}, AT_EMPTY_PATH) = 0
+320191 write(1, "bin\nboot\ndev\netc\nhome\nlib\nlib64\n"..., 111 <unfinished ...>
+320192 <... read resumed>, "bin\nboot\ndev\netc\nhome\nlib\nlib64\n"..., 16320) = 111
+320191 <... write resumed>)             = 111
+320192 read(0 <unfinished ...>
+320191 close(1 <unfinished ...>
+320192 <... read resumed>, "", 16320)   = 0
+320191 <... close resumed>)             = 0
+320192 newfstatat(1, "" <unfinished ...>
+320191 close(2 <unfinished ...>
+320192 <... newfstatat resumed>, {st_mode=S_IFCHR|0620, st_rdev=makedev(0x88, 0x3), ...}, AT_EMPTY_PATH) = 0
+320191 <... close resumed>)             = 0
+320192 write(1, "22\n", 3 <unfinished ...>
+320191 exit_group(0)                    = ?
+320192 <... write resumed>)             = 3
+320192 close(0 <unfinished ...>
+320191 +++ exited with 0 +++
+320188 <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 320191
+320188 wait4(-1 <unfinished ...>
+320192 <... close resumed>)             = 0
+320192 close(1)                         = 0
+320192 close(2)                         = 0
+320192 exit_group(0)                    = ?
+320192 +++ exited with 0 +++
+320188 <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 320192
+320188 rt_sigaction(SIGINT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20}, {sa_handler=0x558a87a7bfd0, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20}, 8) = 0
+320188 ioctl(2, TIOCGWINSZ, {ws_row=34, ws_col=126, ws_xpixel=2016, ws_ypixel=1088}) = 0
+320188 rt_sigprocmask(SIG_SETMASK, [CHLD], NULL, 8) = 0
+320188 close(3)                         = -1 EBADF (Bad file descriptor)
+320188 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+320188 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=320191, si_uid=1000, si_status=0, si_utime=0, si_stime=1 /* 0.01 s */} ---
+320188 wait4(-1, 0x7ffd258255d0, WNOHANG, NULL) = -1 ECHILD (No child processes)
+320188 rt_sigreturn({mask=[]})          = 0
+320188 newfstatat(AT_FDCWD, ".", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+320188 newfstatat(AT_FDCWD, "/home/user/bin/date", 0x7ffd25825970, 0) = -1 ENOENT (No such file or directory)
+320188 newfstatat(AT_FDCWD, "/usr/bin/date", {st_mode=S_IFREG|0755, st_size=104864, ...}, 0) = 0
+320188 newfstatat(AT_FDCWD, "/usr/bin/date", {st_mode=S_IFREG|0755, st_size=104864, ...}, 0) = 0
+320188 geteuid()                        = 1000
+320188 getegid()                        = 1000
+320188 getuid()                         = 1000
+320188 getgid()                         = 1000
+320188 access("/usr/bin/date", X_OK)    = 0
+320188 newfstatat(AT_FDCWD, "/usr/bin/date", {st_mode=S_IFREG|0755, st_size=104864, ...}, 0) = 0
+320188 geteuid()                        = 1000
+320188 getegid()                        = 1000
+320188 getuid()                         = 1000
+320188 getgid()                         = 1000
+320188 access("/usr/bin/date", R_OK)    = 0
+320188 rt_sigprocmask(SIG_BLOCK, NULL, [], 8) = 0
+320188 rt_sigprocmask(SIG_BLOCK, [INT TERM CHLD], [], 8) = 0
+320188 clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x7f5c88acaa10) = 320193
+320193 set_robust_list(0x7f5c88acaa20, 24 <unfinished ...>
+320188 rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+320193 <... set_robust_list resumed>)   = 0
+320188 <... rt_sigprocmask resumed>, NULL, 8) = 0
+320193 getpid( <unfinished ...>
+320188 rt_sigprocmask(SIG_BLOCK, [CHLD] <unfinished ...>
+320193 <... getpid resumed>)            = 320193
+320188 <... rt_sigprocmask resumed>, [], 8) = 0
+320193 rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+320188 rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+320193 <... rt_sigprocmask resumed>, NULL, 8) = 0
+320188 <... rt_sigprocmask resumed>, NULL, 8) = 0
+320193 rt_sigaction(SIGTSTP, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20} <unfinished ...>
+320188 rt_sigprocmask(SIG_BLOCK, [CHLD] <unfinished ...>
+320193 <... rt_sigaction resumed>, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20}, 8) = 0
+320188 <... rt_sigprocmask resumed>, [], 8) = 0
+320193 rt_sigaction(SIGTTIN, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20} <unfinished ...>
+320188 rt_sigaction(SIGINT, {sa_handler=0x558a87a7bfd0, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20} <unfinished ...>
+320193 <... rt_sigaction resumed>, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20}, 8) = 0
+320188 <... rt_sigaction resumed>, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20}, 8) = 0
+320188 wait4(-1 <unfinished ...>
+320193 rt_sigaction(SIGTTOU, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20}, 8) = 0
+320193 rt_sigaction(SIGINT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20}, 8) = 0
+320193 rt_sigaction(SIGQUIT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20}, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20}, 8) = 0
+320193 rt_sigaction(SIGCHLD, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f5c88b0aa20}, {sa_handler=0x558a87a79650, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f5c88b0aa20}, 8) = 0
+320193 openat(AT_FDCWD, "/dev/null", O_WRONLY|O_CREAT|O_TRUNC, 0666) = 3
+320193 dup2(3, 1)                       = 1
+320193 close(3)                         = 0
+320193 execve("/usr/bin/date", ["date", "+%Y"], 0x558a8b562440 /* 37 vars */) = 0
+320193 brk(NULL)                        = 0x56500c442000
+320193 access("/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory)
+320193 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+320193 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=87239, ...}, AT_EMPTY_PATH) = 0
+320193 mmap(NULL, 87239, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f0928967000
+320193 close(3)                         = 0
+320193 openat(AT_FDCWD, "/lib64/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+320193 read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0P~\2\0\0\0\0\0"..., 832) = 832
+320193 pread64(3, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 784, 64) = 784
+320193 newfstatat(3, "", {st_mode=S_IFREG|0755, st_size=1946536, ...}, AT_EMPTY_PATH) = 0
+320193 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f0928965000
+320193 pread64(3, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 784, 64) = 784
+320193 mmap(NULL, 1998288, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x7f092877d000
+320193 mmap(0x7f09287a3000, 1417216, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x26000) = 0x7f09287a3000
+320193 mmap(0x7f09288fd000, 348160, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x180000) = 0x7f09288fd000
+320193 mmap(0x7f0928952000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1d4000) = 0x7f0928952000
+320193 mmap(0x7f0928958000, 52688, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7f0928958000
+320193 close(3)                         = 0
+320193 mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f092877a000
+320193 arch_prctl(ARCH_SET_FS, 0x7f092877a740) = 0
+320193 set_tid_address(0x7f092877aa10)  = 320193
+320193 set_robust_list(0x7f092877aa20, 24) = 0
+320193 rseq(0x7f092877b060, 0x20, 0, 0x53053053) = 0
+320193 mprotect(0x7f0928952000, 16384, PROT_READ) = 0
+320193 mprotect(0x565003819000, 8192, PROT_READ) = 0
+320193 mprotect(0x7f09289b5000, 8192, PROT_READ) = 0
+320193 prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+320193 munmap(0x7f0928967000, 87239)    = 0
+320193 getrandom("\xb8\x8c\xec\x43\xff\x3f\x89\x45", 8, GRND_NONBLOCK) = 8
+320193 brk(NULL)                        = 0x56500c442000
+320193 brk(0x56500c463000)              = 0x56500c463000
+320193 openat(AT_FDCWD, "/etc/localtime", O_RDONLY|O_CLOEXEC) = 3
+320193 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=908, ...}, AT_EMPTY_PATH) = 0
+320193 newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=908, ...}, AT_EMPTY_PATH) = 0
+320193 read(3, "TZif2\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0"..., 4096) = 908
+320193 lseek(3, -857, SEEK_CUR)         = 51
+320193 read(3, "TZif2\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0"..., 4096) = 857
+320193 close(3)                         = 0
+320193 newfstatat(1, "", {st_mode=S_IFCHR|0666, st_rdev=makedev(0x1, 0x3), ...}, AT_EMPTY_PATH) = 0
+320193 ioctl(1, TCGETS, 0x7ffeb5886140) = -1 ENOTTY (Inappropriate ioctl for device)
+320193 write(1, "2026\n", 5)            = 5
+320193 close(1)                         = 0
+320193 close(2)                         = 0
+320193 exit_group(0)                    = ?
+320193 +++ exited with 0 +++
+320188 <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 320193
+320188 rt_sigaction(SIGINT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20}, {sa_handler=0x558a87a7bfd0, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f5c88b0aa20}, 8) = 0
+320188 ioctl(2, TIOCGWINSZ, {ws_row=34, ws_col=126, ws_xpixel=2016, ws_ypixel=1088}) = 0
+320188 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+320188 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=320193, si_uid=1000, si_status=0, si_utime=0, si_stime=1 /* 0.01 s */} ---
+320188 wait4(-1, 0x7ffd258254d0, WNOHANG, NULL) = -1 ECHILD (No child processes)
+320188 rt_sigreturn({mask=[]})          = 0
+320188 rt_sigprocmask(SIG_BLOCK, [CHLD], [], 8) = 0
+320188 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+320188 exit_group(0)                    = ?
+320188 +++ exited with 0 +++

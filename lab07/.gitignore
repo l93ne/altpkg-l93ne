@@ -1,0 +1,10 @@
+sources/rnd
+sources/rnd-static
+sources/*.so
+sources/fmove
+sources/fmove.out
+sources/run/
+sources/fileops/fileops
+sources/fileops/run/
+sources/hello-g
+sources/hello-nog

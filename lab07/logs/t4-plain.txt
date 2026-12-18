@@ -1,0 +1,3 @@
+run 0: 255 run 1: 210 run 2: 608 run 3: 844 run 4: 237
+run 0: 12 run 1: 783 run 2: 554 run 3: 582 run 4: 933
+run 0: 531 run 1: 773 run 2: 287 run 3: 78 run 4: 544

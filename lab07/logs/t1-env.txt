@@ -1,0 +1,4 @@
+execve("/usr/bin/env", ["/usr/bin/env"], ["A=1", "B=two"]) = 0
+A=1
+B=two
++++ exited with 0 +++

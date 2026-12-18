@@ -1,0 +1,4 @@
+write(1, "hello\n", 6)                  = 6
+ > /home/user/altpkg-l93ne/lab07/sources/hello-g(f+0x21) [0x116a]
+ > /home/user/altpkg-l93ne/lab07/sources/hello-g(main+0x8) [0x1176]
+ > /home/user/altpkg-l93ne/lab07/sources/hello-g(_start+0x20) [0x1080]

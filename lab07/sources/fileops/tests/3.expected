@@ -1,0 +1,14 @@
+start: 5 operations
+SIGUSR1: operation 1
+SIGUSR2: 1 of 3
+op 1: ok
+SIGUSR1: operation 2
+SIGUSR2: 2 of 3
+op 2: ok
+SIGUSR1: operation 3
+SIGUSR2: 3 of 3
+stopped by SIGUSR2
+rc=3
+op1.tmp
+op2.tmp
+op3.tmp

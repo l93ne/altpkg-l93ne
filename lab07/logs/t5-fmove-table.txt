@@ -1,0 +1,12 @@
+1 no arguments: rc=1 src=yes dst=no msg=Usage: fmove SRC DST
+2 missing source: rc=2 src=no dst=no msg=No such file or directory
+3 source not readable: rc=2 src=yes dst=no msg=Permission denied
+4 target dir not writable: rc=3 src=yes dst=no msg=Permission denied
+5 success: rc=0 src=no dst==src msg=-
+6 target exists, replaced: rc=0 src=no dst==src msg=-
+7 read error (injected): rc=4 src=yes dst=no msg=Input/output error
+8 write error (injected): rc=5 src=yes dst=no msg=No space left on device
+9 close error (injected): rc=6 src=yes dst=no msg=Input/output error
+10 unlink error (injected): rc=7 src=yes dst==src msg=Permission denied
+11 nounlink: name with keep: rc=7 src=yes dst==src msg=Operation not permitted
+12 nounlink: other name: rc=0 src=no dst==src msg=-

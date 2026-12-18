@@ -1,0 +1,14 @@
+time(nil)                                        = 1797553026
+clock()                                          = 3858
+srand(1797551248)                                = <void>
+rand()                                           = 553065432
+__printf_chk(2, '%')                             = 9
+rand()                                           = 52137732
+__printf_chk(2, '%')                             = 9
+rand()                                           = 194298289
+__printf_chk(2, '%')                             = 9
+rand()                                           = 419051698
+__printf_chk(2, '%')                             = 9
+rand()                                           = 1341575202
+__printf_chk(2, '%')                             = 9
++++ exited (status 0) +++

@@ -1,0 +1,2 @@
+strace: attach: ptrace(PTRACE_SEIZE, 323559): Операция не позволена
+ptrace: Операция не позволена.

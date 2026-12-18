@@ -1,0 +1,4 @@
+start: 5 operations
+op 1: read: Input/output error
+failed at operation 1
+rc=2

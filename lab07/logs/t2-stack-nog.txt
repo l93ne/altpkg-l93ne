@@ -1,0 +1,4 @@
+write(1, "hello\n", 6)                  = 6
+ > /home/user/altpkg-l93ne/lab07/sources/hello-nog() [0x116a]
+ > /home/user/altpkg-l93ne/lab07/sources/hello-nog() [0x1176]
+ > /home/user/altpkg-l93ne/lab07/sources/hello-nog() [0x1080]

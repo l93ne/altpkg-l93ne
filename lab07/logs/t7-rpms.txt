@@ -1,0 +1,2 @@
+fileops-l93ne-1.0-alt1.x86_64.rpm
+fileops-l93ne-debuginfo-1.0-alt1.x86_64.rpm

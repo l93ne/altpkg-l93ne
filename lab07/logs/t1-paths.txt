@@ -1,0 +1,6 @@
+close(3</usr/lib64/libtinfo.so.6.5>)    = 0
+close(3</usr/lib64/libselinux.so.1>)    = 0
+close(3</usr/lib64/libcap.so.2.69>)     = 0
+close(3</usr/lib/locale/ru_RU.utf8/LC_IDENTIFICATION>) = 0
+close(3</usr/lib/locale/ru_RU.utf8/LC_MEASUREMENT>) = 0
+close(3</usr/lib/locale/ru_RU.utf8/LC_TELEPHONE>) = 0

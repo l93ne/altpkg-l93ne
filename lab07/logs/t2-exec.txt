@@ -1,0 +1,13 @@
+320301 execve("/usr/bin/sh", ["sh", "-c", "ls / | wc -l; date +%Y > /dev/nu"...], 0x7ffc639fbec8 /* 37 vars */) = 0
+320301 clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x7f6ca6892a10) = 320303
+320301 clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x7f6ca6892a10) = 320304
+320304 execve("/usr/bin/wc", ["wc", "-l"], 0x55dcb7263440 /* 37 vars */) = 0
+320303 execve("/usr/bin/ls", ["ls", "/"], 0x55dcb7263440 /* 37 vars */) = 0
+320303 +++ exited with 0 +++
+320304 +++ exited with 0 +++
+320301 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=320303, si_uid=1000, si_status=0, si_utime=0, si_stime=2 /* 0.02 s */} ---
+320301 clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x7f6ca6892a10) = 320311
+320311 execve("/usr/bin/date", ["date", "+%Y"], 0x55dcb7263440 /* 37 vars */) = 0
+320311 +++ exited with 0 +++
+320301 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=320311, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+320301 +++ exited with 0 +++

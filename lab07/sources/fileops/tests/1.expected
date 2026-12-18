@@ -1,0 +1,8 @@
+start: 5 operations
+op 1: ok
+op 2: ok
+op 3: ok
+op 4: ok
+op 5: ok
+done
+rc=0

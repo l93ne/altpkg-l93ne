@@ -1,0 +1,5 @@
+warning: sigaction SIGUSR2: Invalid argument
+start: 5 operations
+op 1: ok
+rc=140
++++ killed by SIGUSR2 +++

@@ -1,0 +1,5 @@
+                           168
+-e trace=%file             66
+-e trace=openat            37
+-e trace=openat -P x3      4
+-z -e trace=openat -P x3   2
