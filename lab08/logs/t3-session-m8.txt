@@ -1,0 +1,3 @@
+Script started on 2026-12-18 03:40:38+03:00 [COMMAND="./ks2" <not executed on terminal>]
+[?1049h[22;0;0t[1;24r(B[m[4l[?7h[H[2J[9;9H(0[0mlq[61bk(B[10;9H(0[0mx(B keyshow-l93ne 1.0, margin 8, keypad off[10;72H(0[0mx(B[11;9H(0[0mx(B bug reports: https://github.com/l93ne/keyshow-l93ne/issues   (0[0mx(B[12;9H(0[0mx(B[12;72H(0[0mx(B[13;9H(0[0mx(B Press a key (q or ESC to quit)[13;72H(0[0mx(B[14;9H(0[0mx(B[14;72H(0[0mx(B[15;9H(0[0mx(B[15;72H(0[0mx(B[16;9H(0[0mmq[61bj(B[13;41H(0[0m(B[24;1H[?1049l[23;0;0t[?1l>
+Script done on 2026-12-18 03:40:40+03:00 [COMMAND_EXIT_CODE="0"]

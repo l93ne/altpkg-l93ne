@@ -1,0 +1,7 @@
+configure:3217: checking for initscr in -lncursesw
+configure:3246: gcc -o conftest -g -O2   conftest.c -lncursesw   >&5
+ld: cannot find -lncursesw: No such file or directory
+| char initscr (void);
+| int
+| return initscr ();
+configure:3256: result: no

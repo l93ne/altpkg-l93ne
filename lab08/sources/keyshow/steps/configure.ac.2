@@ -1,0 +1,26 @@
+#                                               -*- Autoconf -*-
+# Process this file with autoconf to produce a configure script.
+
+AC_PREREQ([2.71])
+AC_INIT([keyshow-l93ne], [1.0], [https://github.com/l93ne/keyshow-l93ne/issues])
+AC_CONFIG_SRCDIR([keyshow.c])
+
+# Checks for programs.
+AC_PROG_CC
+
+# Checks for libraries.
+# обязательная: при отсутствии конфигурация прерывается
+AC_CHECK_LIB([ncursesw], [initscr], [],
+             [AC_MSG_ERROR([library ncursesw not found, install libncursesw-devel])])
+# необязательная: заведомо отсутствует, результат только фиксируется
+AC_CHECK_LIB([nosuch_l93ne], [nosuch_function])
+
+# Checks for header files.
+AC_CHECK_HEADERS([unistd.h error.h])
+AC_CHECK_HEADER([ncurses.h], [],
+                [AC_MSG_ERROR([header ncurses.h not found, install libncursesw-devel])])
+
+# Checks for library functions.
+AC_FUNC_ERROR_AT_LINE
+
+AC_OUTPUT

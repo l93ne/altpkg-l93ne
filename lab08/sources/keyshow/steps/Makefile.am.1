@@ -1,0 +1,11 @@
+bin_PROGRAMS = keyshow
+keyshow_SOURCES = keyshow.c
+AM_CFLAGS = -Wall
+
+
+# Очистка рабочего дерева средствами git: удаляет всё неотслеживаемое и неисключённое,
+# в отличие от clean/distclean, которые знают только о файлах, порождённых make/configure.
+gitclean:
+	cd $(top_srcdir) && git clean -df
+
+.PHONY: gitclean

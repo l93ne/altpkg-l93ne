@@ -1,0 +1,19 @@
+#                                               -*- Autoconf -*-
+# Process this file with autoconf to produce a configure script.
+
+AC_PREREQ([2.71])
+AC_INIT([keyshow-l93ne], [1.0], [https://github.com/l93ne/keyshow-l93ne/issues])
+AC_CONFIG_SRCDIR([keyshow.c])
+
+# Checks for programs.
+AC_PROG_CC
+
+# Checks for libraries.
+
+# Checks for header files.
+AC_CHECK_HEADERS([unistd.h])
+
+# Checks for library functions.
+AC_FUNC_ERROR_AT_LINE
+
+AC_OUTPUT

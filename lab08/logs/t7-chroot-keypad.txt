@@ -1,0 +1,2 @@
+KEY_F(1)
+keypad on

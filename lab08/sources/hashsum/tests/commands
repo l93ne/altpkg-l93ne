@@ -1,0 +1,6 @@
+md5 "abc
+sha1 "abc
+SHA256 "abc
+sha512 "abc
+md5 /nonexistent/file
+Md5 "abc

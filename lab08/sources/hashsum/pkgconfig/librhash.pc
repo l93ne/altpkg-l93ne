@@ -1,0 +1,9 @@
+prefix=/usr
+libdir=${prefix}/lib64
+includedir=${prefix}/include
+
+Name: librhash
+Description: RHash library for hash sums (pc-file written for the lab: ALT package has none)
+Version: 1.3.5
+Libs: -L${libdir} -lrhash
+Cflags: -I${includedir}
