@@ -102,7 +102,7 @@ t4_chain() {
 }
 t4_ignore() {
     local f
-    for f in greet locale x.pot ru.po~ a.mo; do git -C "$S/i18n" check-ignore -q "$f" || return 1; done
+    for f in greet locale/ru/LC_MESSAGES/x.mo x.pot ru.po~ a.mo; do git -C "$S/i18n" check-ignore -q "$f" || return 1; done
     ! git -C "$S/i18n" check-ignore -q ru.po && ! git -C "$S/i18n" check-ignore -q greet.c
 }
 
