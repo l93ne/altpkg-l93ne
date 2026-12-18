@@ -1,0 +1,15 @@
+Hello! This program prints a few lines of text.
+The weather is really fine today.
+1 file found
+2 files found
+5 files found
+11 files found
+12 files found
+14 files found
+21 files found
+22 files found
+25 files found
+101 files found
+111 files found
+Have a nice day!
+Goodbye.

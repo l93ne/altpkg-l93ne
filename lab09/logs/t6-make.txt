@@ -1,0 +1,13 @@
+make  all-recursive
+make[1]: вход в каталог «/home/user/altpkg-l93ne/lab09/sources/greet-l93ne»
+Making all in po
+make[2]: вход в каталог «/home/user/altpkg-l93ne/lab09/sources/greet-l93ne/po»
+make[2]: Цель «all» не требует выполнения команд.
+make[2]: выход из каталога «/home/user/altpkg-l93ne/lab09/sources/greet-l93ne/po»
+Making all in src
+make[2]: вход в каталог «/home/user/altpkg-l93ne/lab09/sources/greet-l93ne/src»
+make[2]: Цель «all» не требует выполнения команд.
+make[2]: выход из каталога «/home/user/altpkg-l93ne/lab09/sources/greet-l93ne/src»
+make[2]: вход в каталог «/home/user/altpkg-l93ne/lab09/sources/greet-l93ne»
+make[2]: выход из каталога «/home/user/altpkg-l93ne/lab09/sources/greet-l93ne»
+make[1]: выход из каталога «/home/user/altpkg-l93ne/lab09/sources/greet-l93ne»

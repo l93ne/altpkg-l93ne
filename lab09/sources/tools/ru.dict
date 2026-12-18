@@ -1,0 +1,8 @@
+Hello! This program prints a few lines of text.\n	Привет! Эта программа выводит несколько строк текста.\n
+The weather is fine today.\n	Сегодня хорошая погода.\n
+Counting files:\n	Считаем файлы:\n
+%d file(s) found\n	Найдено файлов: %d\n
+Goodbye.\n	До свидания.\n
+Have a nice day!\n	Хорошего дня!\n
+%d file found\n	Найден %d файл\n|Найдено %d файла\n|Найдено %d файлов\n
+See you later!\n	До скорой встречи!\n

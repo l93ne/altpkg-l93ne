@@ -1,0 +1,3 @@
+cc -Wall -DDOMAIN=\"greet-l93ne\" -DLOCALEDIR=\"/home/user/altpkg-l93ne/lab09/sources/i18n/locale\" -o greet greet.c
+mkdir -p locale/ru/LC_MESSAGES/
+msgfmt --check -o locale/ru/LC_MESSAGES/greet-l93ne.mo ru.po

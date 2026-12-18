@@ -1,0 +1,2 @@
+C            A B a b | Friday 18 December | 3.00
+ru_RU.UTF-8  a A b B | Пятница 18 декабря | 3,00

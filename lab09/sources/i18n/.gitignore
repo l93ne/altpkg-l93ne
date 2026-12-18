@@ -1,0 +1,6 @@
+greet
+locale/
+*.pot
+*.po~
+*.mo
+*.gmo
